@@ -42,7 +42,7 @@ widget = {
     },
     // Primer toque: primera letra. Segundo: tu pista, si la hay. Después, letra a letra.
     hint(ctx) {
-      const g = { ...game(ctx) }, d = by(g.c); g.helped = true;
+      const g = { ...game(ctx) }, d = by(g.c); if (g.hints >= 3) return; g.hints = (g.hints || 0) + 1; g.helped = true;
       if (tipOf(d) && g.typed > 0 && !g.told) { g.tip = true; g.told = true; }
       else { g.typed++; g.bad = ""; g.tip = false; if (g.typed >= letters(d).length) return finish(ctx, g, false); }
       keep(ctx, g);
@@ -62,7 +62,7 @@ widget = {
     const med = f === "medium", kh = med ? 32 : 36, cols = 7, keyW = (302 - 6 * 8 + 8) / 7;
     const cell = { height: kh, maxWidth: "infinity", background: KEY, cornerRadius: 10 };
     const key = l => Button({ action: "letter", args: { l }, hidden: g.bad.includes(l) }, t(l.toUpperCase(), 17, "bold", cell));
-    const eye = Button({ action: "hint", args: {} }, Icon("lightbulb", { label: "Pista", font: 17, weight: "bold", color: P("#FFFFFF", "#12303D"), ...cell, background: INK }));
+    const eye = Button({ action: "hint", args: {}, hidden: g.hints >= 3 }, Icon("lightbulb", { label: "Pista", font: 17, weight: "bold", color: P("#FFFFFF", "#12303D"), ...cell, background: INK }));
     const skip = Button({ action: "skip", args: {} }, Icon("arrow-right", { label: "Pasar al siguiente", font: 17, weight: "bold", ...cell, background: P("#12303D2E", "#FFFFFF1C") }));
     const all = [...(med ? bank(d) : [..."abcdefghijklmnopqrstuvwxyz"]).map(key), eye, skip], lines = [];
     for (let i = 0; i < all.length; i += cols) lines.push(HStack({ spacing: 8 }, all.slice(i, i + cols)));

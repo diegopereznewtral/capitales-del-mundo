@@ -429,18 +429,18 @@ const next=()=>{if(game||mode()=='contrarreloj')return;if(mode()=='recordar')ret
 function hold(){S.now=!over&&q?{c:q.c,hint,miss,w:counts}:null;const k=JSON.stringify(S.now),fresh=k!=kept;kept=k;if(ref&&fresh)S.t=Date.now();
   try{localStorage.setItem('capitales',JSON.stringify(S))}catch{}if(fresh)push();document.body.classList.toggle('sin',!counts)}
 function say(...parts){const e=$('say');e.textContent='';for(const p of parts){if(typeof p=='string')e.append(p);else{const s=document.createElement('strong');s.className=p[1]||'';s.textContent=p[0];e.append(s)}}}
-function tell(){$('eye').classList.add('lit'); // 1.º toque: primera letra. 2.º: tu pista, si la hay. Después, letra a letra; con 6 letras o menos, 3 como mucho.
-  const own=tip(q),L=[...cap(q)],all=L.filter(x=>/\p{L}/u.test(x)).length,max=all<7?Math.min(3,all-1):all,n=Math.min(max,own&&hint>1?hint-1:hint);let i=0,k=0;while(i<L.length&&k<n){if(/\p{L}/u.test(L[i]))k++;i++}
-  const full=i>=L.length;say(tx('Empieza por ','It starts with '),[L.slice(0,i).join('')+(full?'':'…')],own&&hint>1?tx(' Tu pista: ',' Your hint: ')+veil(own):'');if(full||n>=max&&(!own||hint>1))$('eye').disabled=true}
+function tell(){$('eye').classList.add('lit'); // 1.º toque: primera letra. 2.º: tu pista, si la hay. Después, letra a letra. Máximo 3 pistas y nunca la palabra entera.
+  const own=tip(q),L=[...cap(q)],all=L.filter(x=>/\p{L}/u.test(x)).length,max=Math.min(3,all-1),n=Math.min(max,own&&hint>1?hint-1:hint);let i=0,k=0;while(i<L.length&&k<n){if(/\p{L}/u.test(L[i]))k++;i++}
+  say(tx('Empieza por ','It starts with '),[L.slice(0,i).join('')+'…'],own&&hint>1?tx(' Tu pista: ',' Your hint: ')+veil(own):'');if(hint>=3||n>=max&&(!own||hint>1))$('eye').disabled=true}
 function veil(h){ // tapa la solución si la pista la contiene
   const f=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),H=f(h.normalize('NFC')),h2=h.normalize('NFC');if(H.length!=h2.length)return h;let o=h2;for(const k of valid(q).map(f).sort((a,b)=>b.length-a.length)){let i=-1;while(k.length>3&&(i=H.indexOf(k,i+1))>=0)o=o.slice(0,i)+'_'.repeat(k.length)+o.slice(i+k.length)}return o.replace(/_+/g,'(…)')}
 function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=c}return p[b.length]}
 function judge(v){const t=norm(v),all=valid(q).map(norm);if(all.includes(t))return'ok';
   const other=D.find(d=>d.c!=q.c&&valid(d).some(k=>norm(k)==t));if(other)return other;
   return all.some(k=>lev(t,k)<=(k.length>9?2:k.length>4?1:0))?'casi':''}
-function score(ok){const[a,b,c]=st(q.c);S.p[q.c]=ok?[a+1,b,Math.max(0,c-1)]:[a,b+1,Math.min(3,c+2)];if(counts){run=ok&&!miss&&hint<=FREE?run+1:0;S.run=run;S.best=Math.max(S.best||0,run)}save();sum();if(counts&&run&&!calm.matches)for(const i of['score','chip']){const c=$(i);c.classList.remove('pop','fin');void c.offsetWidth;c.classList.add('pop')}}
-// La racha se pierde al decir la capital de otro país o al pedir más de 4 pistas, aunque luego se acierte
-const FREE=4;function lose(){if(!run||!counts)return;run=S.run=0;save();sum();const c=$('chip');c.classList.remove('pop','fin');void c.offsetWidth;c.classList.add('fin')}
+function score(ok){const[a,b,c]=st(q.c);S.p[q.c]=ok?[a+1,b,Math.max(0,c-1)]:[a,b+1,Math.min(3,c+2)];if(counts){run=ok&&!miss?run+1:0;S.run=run;S.best=Math.max(S.best||0,run)}save();sum();if(counts&&run&&!calm.matches)for(const i of['score','chip']){const c=$(i);c.classList.remove('pop','fin');void c.offsetWidth;c.classList.add('pop')}}
+// La racha se pierde al decir la capital de otro país, aunque luego se acierte
+function lose(){if(!run||!counts)return;run=S.run=0;save();sum();const c=$('chip');c.classList.remove('pop','fin');void c.offsetWidth;c.classList.add('fin')}
 // Cada vez toca una curiosidad distinta del país; no se repite hasta haberlas visto todas
 function fact(d){const l=facts(d),f=S.f??={},i=f[d.c]==null?(d.t?0:Math.floor(Math.random()*l.length)):(f[d.c]+1)%l.length;f[d.c]=i;try{localStorage.setItem('capitales',JSON.stringify(S))}catch{}return l[i]}
 function finish(ok,...msg){over=true;score(ok);hold();$('answer').className=ok?'yes':'was';$('answer').value=cap(q);$('eye').disabled=true;$('skip').hidden=true;$('next').hidden=false;
@@ -502,7 +502,7 @@ $('answer').onblur=()=>setTimeout(()=>{if(!own()&&document.activeElement!=$('ans
 visualViewport?.addEventListener('resize',fit);addEventListener('resize',fit);
 // Tocar un botón no cierra el teclado del móvil
 for(const i of['eye','skip','stop','next'])$(i).onpointerdown=e=>e.preventDefault(),$(i).onmousedown=e=>e.preventDefault();
-$('eye').onclick=()=>{if(!q||over)return;hint++;const had=run;if(hint>FREE)lose();hold();tell();if(hint==FREE&&run&&counts&&!$('eye').disabled)$('say').append(tx(' Con otra pista más, pierdes la racha.',' One more hint and you lose your streak.'));else if(had&&!run)$('say').append(tx(' Racha perdida: más de 4 pistas.',' Streak lost: more than 4 hints.'));if(q.c=='SZ'&&hint==2&&tip(q)){const up=small();shut();return setTimeout(goal10,up?420:0)}write()};
+$('eye').onclick=()=>{if(!q||over)return;hint++;hold();tell();if(q.c=='SZ'&&hint==2&&tip(q)){const up=small();shut();return setTimeout(goal10,up?420:0)}write()};
 $('skip').onclick=()=>q&&finish(false,tx('Es ','It’s '),[cap(q)],'.');
 $('next').onclick=()=>{next();if(mode()=='jugar')write()};
 function sum(){const z=S.z.map(k=>ZN[k]);$('sum').textContent=(S.only?tx('Mis fallos','My misses'):mode()=='recordar'&&S.l<4?tx('Medias y difíciles','Medium and hard'):LN[S.l])+', '+(z.length?new Intl.ListFormat(tx('es','en-GB')).format(z):tx('mundo entero','whole world'));
