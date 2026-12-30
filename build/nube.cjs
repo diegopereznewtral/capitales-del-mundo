@@ -1,0 +1,27 @@
+// Cerrar la app y volver sin memoria del navegador: solo queda lo guardado en la cuenta (simulada). node nube.cjs [html] [puerto]
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http');const A='/home/user/capitales/app/',H=process.argv[2]||A+'index.html',P=+process.argv[3]||8351,D=JSON.parse(fs.readFileSync(A+'paises.json'));
+http.createServer((q,r)=>{r.setHeader('content-type',q.url.endsWith('json')?'application/json':'text/html;charset=utf-8');r.end(fs.readFileSync(q.url=='/'?H:A+q.url))}).listen(P);
+let mal=0;const ok=(n,c,x='')=>{if(!c)mal++;console.log(c?'bien':'MAL',n,x)},de=n=>D.find(d=>d.p==n);
+(async()=>{const b=await chromium.launch();
+const abre=async(N,lento=150,local)=>{const p=await(await b.newContext({viewport:{width:402,height:758},isMobile:true,hasTouch:true})).newPage();p.on('pageerror',e=>{mal++;console.log('ERR',e.message)});
+ await p.exposeFunction('_lee',()=>N.v||null);await p.exposeFunction('_pon',v=>{N.v=v;N.n=(N.n||0)+1});
+ await p.addInitScript(([ms,local])=>{if(local)localStorage.capitales=local;const w=t=>new Promise(r=>setTimeout(r,t));const doc={get:async()=>{await w(ms);const v=await _lee();return{exists:!!v,data:()=>v&&JSON.parse(v)}},set:async o=>{await _pon(JSON.stringify(o))}};window.claude={use:async n=>n=='user'?{id:async()=>'u'}:{doc:()=>doc}}},[lento,local]);
+ await p.goto(`http://localhost:${P}/`);await p.waitForSelector('#map canvas',{state:'attached'});await p.waitForTimeout(900+lento);return p};
+const n=p=>p.innerText('#name'),run=p=>p.evaluate(()=>document.getElementById('run').textContent),pon=(p,v)=>p.evaluate(v=>{const a=document.getElementById('answer');a.value=v;a.dispatchEvent(new Event('input'))},v),base=x=>({v:JSON.stringify({l:4,z:[],only:false,p:{},e:{},t:5,run:7,best:7,...x})}),cierra=p=>p.context().close();
+const sig=async p=>{await p.waitForTimeout(150);await p.evaluate(()=>document.getElementById('next').click());await p.waitForTimeout(500)};
+const filtro=async(p,...s)=>{await p.evaluate(s=>{const c=q=>document.querySelector(q).click();c('#filter');s.forEach(c);c('#done')},s);await p.waitForTimeout(400)};
+await Promise.all([(async()=>{const N=base();let bien=0,vals=[];let p=await abre(N);let a=await n(p);for(let i=0;i<4;i++){await cierra(p);p=await abre(N);const x=await n(p);vals.push(x);bien+=x==a}ok('cerrar 4 veces: mismo país y racha',bien==4&&await run(p)=='7',a+' → '+vals);
+  await pon(p,de(a).k);await sig(p);const c=await n(p);await cierra(p);p=await abre(N);ok('tras acertar y cerrar enseguida',c!=a&&await n(p)==c&&await run(p)=='8',c);
+  await p.evaluate(()=>{for(let i=0;i<2;i++)document.getElementById('eye').click()});await p.waitForTimeout(60);const h=JSON.parse(N.v).now;ok('pistas en la cuenta al momento',h?.hint==2);
+  await p.evaluate(()=>document.getElementById('skip').click());await p.waitForTimeout(60);await cierra(p);p=await abre(N);ok('pasar y cerrar al instante pierde la racha',await run(p)=='0')})(),
+(async()=>{const N=base({now:{c:'FR',hint:0,miss:0}}),p=await abre(N,3000);ok('cuenta lenta: espera y sale el pendiente',await n(p)=='Francia'&&await run(p)=='7',await n(p));await cierra(p);
+  const M=base({now:{c:'FR',hint:0,miss:0}}),q=await abre(M,7000);await q.waitForTimeout(300);ok('cuenta muy lenta: vuelve al pendiente',await n(q)=='Francia'&&await run(q)=='7',await n(q))})(),
+(async()=>{const N=base({t:9e12,now:{c:'FR',hint:0,miss:0}}),p=await abre(N,150,JSON.stringify({l:4,z:[],p:{},e:{},t:3,run:2,now:{c:'PE',hint:0,miss:0}}));ok('móvil atrasado: manda la cuenta',await n(p)=='Francia'&&await run(p)=='7',await n(p))})(),
+(async()=>{const N={},p=await abre(N),a=await n(p);ok('primera vez: todas',await p.evaluate(()=>document.querySelector('#lv [data-l="4"]').getAttribute('aria-pressed'))=='true');await pon(p,de(a).k);await p.waitForTimeout(200);ok('primera vez: suma',await run(p)=='1')})(),
+(async()=>{const N=base({now:{c:'FR',hint:0,miss:0}}),p=await abre(N);await filtro(p,'#lv [data-l="1"]','#zs [data-z="EU"]');ok('con racha el filtro no cambia el país',await n(p)=='Francia');await pon(p,'París');await p.waitForTimeout(150);ok('ese país aún cuenta',await run(p)=='8');await sig(p);
+  let a=await n(p);ok('siguiente ya es del filtro',de(a).z=='EU'&&a!='Francia',a);await p.screenshot({path:'/tmp/claude-0/s/924108873529/scratchpad/nu-pausa.png'});await pon(p,de(a).k);await p.waitForTimeout(150);ok('con filtro no sube',await run(p)=='8');await sig(p);
+  a=await n(p);await pon(p,'Lima');await p.waitForTimeout(100);await p.evaluate(()=>document.getElementById('skip').click());await p.waitForTimeout(150);ok('con filtro no se pierde',await run(p)=='8');await p.evaluate(()=>document.getElementById('next').click());await p.waitForTimeout(400);
+  a=await n(p);await p.evaluate(()=>document.getElementById('filter').click());await p.waitForTimeout(400);await p.screenshot({path:'/tmp/claude-0/s/924108873529/scratchpad/nu-nivel.png'});await p.evaluate(()=>document.getElementById('done').click());
+  await filtro(p,'#lv [data-l="4"]','#zs [data-w]');a=await n(p);await pon(p,de(a).k);await p.waitForTimeout(150);ok('al volver a todas sigue sumando',await run(p)=='9')})(),
+(async()=>{for(const[t,x]of[['solo un continente',{z:['AF']}],['solo difíciles',{l:3}]]){const p=await abre(base({...x,run:4,best:4}));const a=await n(p);await pon(p,de(a).k);await p.waitForTimeout(1200);ok(t+': no suma ni premia',await run(p)=='4'&&!await p.$('#win'));await cierra(p)}})()]);
+console.log(mal,'mal');process.exit()})().catch(e=>{console.log('MAL',e.message);process.exit(1)})

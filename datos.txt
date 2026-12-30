@@ -1,0 +1,196 @@
+# código|país|continente|dificultad 1-3 (colores del PDF)|capital|también vale|nota|pista personal
+AO|Angola|AF|3|Luanda|||
+BF|Burkina Faso|AF|3|Uagadugú|Ouagadougou||We have to celebrate our differences - Uagadugú
+BI|Burundi|AF|3|Guitega|Gitega|Sustituyó a Buyumbura como capital política en 2019.|
+BJ|Benín|AF|3|Porto Novo|Portonovo;Cotonú|Porto Novo es la capital oficial; Cotonú, la sede del Gobierno. Valen las dos.|
+BW|Botsuana|AF|3|Gaborone|||
+CD|República Democrática del Congo|AF|3|Kinsasa|Kinshasa||
+CF|República Centroafricana|AF|3|Bangui|||
+CG|Congo|AF|3|Brazzaville|||
+CI|Costa de Marfil|AF|3|Yamusukro|Yamoussoukro|Abiyán es la mayor ciudad y sede de buena parte del Gobierno.|
+CM|Camerún|AF|3|Yaundé|Yaounde||
+CV|Cabo Verde|AF|3|Praia|Praya||
+DJ|Yibuti|AF|3|Yibuti|Djibouti;Ciudad de Yibuti||
+DZ|Argelia|AF|2|Argel|Algiers||
+EG|Egipto|AF|1|El Cairo|Cairo||
+ER|Eritrea|AF|3|Asmara|||Se parece a Astaná
+ET|Etiopía|AF|3|Adís Abeba|Addis Abeba;Addis Ababa||
+GA|Gabón|AF|3|Libreville|||
+GH|Ghana|AF|3|Acra|Accra||
+GM|Gambia|AF|3|Banjul|||
+GN|Guinea|AF|3|Conakri|Conakry||
+GQ|Guinea Ecuatorial|AF|3|Ciudad de la Paz|Djibloho;Oyala|Capital desde enero de 2026, por decreto. Antes lo era Malabo, y muchas listas siguen sin actualizarse.|
+GW|Guinea-Bisáu|AF|3|Bisáu|Bissau||
+KE|Kenia|AF|2|Nairobi|||
+KM|Comoras|AF|3|Moroni|||
+LR|Liberia|AF|3|Monrovia|||
+LS|Lesoto|AF|3|Maseru|||
+LY|Libia|AF|3|Trípoli|||
+MA|Marruecos|AF|1|Rabat|||
+MG|Madagascar|AF|1|Antananarivo|Tananarive||
+ML|Mali|AF|3|Bamako|||
+MR|Mauritania|AF|3|Nuakchot|Nouakchott||
+MU|Mauricio|AF|3|Port Louis|||
+MW|Malaui|AF|3|Lilongüe|Lilongwe||
+MZ|Mozambique|AF|3|Maputo|||
+NA|Namibia|AF|3|Windhoek|||
+NE|Níger|AF|3|Niamey|||
+NG|Nigeria|AF|3|Abuya|Abuja|Lagos es la ciudad más poblada, pero dejó de ser la capital en 1991.|
+RW|Ruanda|AF|3|Kigali|||
+SC|Seychelles|AF|3|Victoria|||
+SD|Sudán|AF|3|Jartum|Khartoum||
+SL|Sierra Leona|AF|3|Freetown|||
+SN|Senegal|AF|2|Dakar|||
+SO|Somalia|AF|3|Mogadiscio|Mogadishu||
+SS|Sudán del Sur|AF|3|Yuba|Juba||
+ST|Santo Tomé y Príncipe|AF|2|Santo Tomé|Sao Tome||
+SZ|Esuatini|AF|3|Mbabane|Babane;Lobamba|Mbabane es la capital administrativa; Lobamba, la sede real y legislativa. Valen las dos.|Como Mbappé pero con banana = Mbabane
+TD|Chad|AF|3|Yamena|N'Djamena;Ndjamena||
+TG|Togo|AF|3|Lomé|||
+TN|Túnez|AF|1|Túnez|Tunis;Ciudad de Tunez||
+TZ|Tanzania|AF|3|Dodoma||Dar es-Salam es la mayor ciudad, pero no la capital.|
+UG|Uganda|AF|3|Kampala|||
+ZA|Sudáfrica|AF|3|Pretoria|Ciudad del Cabo;Cape Town;Bloemfontein|Tiene tres: Pretoria (ejecutiva), Ciudad del Cabo (legislativa) y Bloemfontein (judicial). Vale cualquiera.|
+ZM|Zambia|AF|3|Lusaka|||
+ZW|Zimbabue|AF|3|Harare|||
+AG|Antigua y Barbuda|AM|3|Saint John's|Saint John;St Johns;San Juan||
+AR|Argentina|AM|1|Buenos Aires|||
+BB|Barbados|AM|3|Bridgetown|||B - B, ciudad puente
+BO|Bolivia|AM|2|Sucre|La Paz|Sucre es la capital constitucional; La Paz, la sede del Gobierno. Valen las dos.|
+BR|Brasil|AM|1|Brasilia|||
+BS|Bahamas|AM|3|Nasáu|Nassau||
+BZ|Belice|AM|3|Belmopán|Belmopan||
+CA|Canadá|AM|1|Ottawa|Otawa||
+CL|Chile|AM|1|Santiago de Chile|Santiago||
+CO|Colombia|AM|1|Bogotá|||
+CR|Costa Rica|AM|2|San José|||
+CU|Cuba|AM|1|La Habana|Habana||
+DM|Dominica|AM|3|Roseau|||
+DO|República Dominicana|AM|1|Santo Domingo|||
+EC|Ecuador|AM|1|Quito|||
+GD|Granada|AM|3|Saint George|Saint George's;St Georges;San Jorge||
+GT|Guatemala|AM|1|Ciudad de Guatemala|Guatemala||
+GY|Guyana|AM|3|Georgetown|||
+HN|Honduras|AM|2|Tegucigalpa|Comayagüela;Tegucigalpa y Comayagüela|La Constitución fija como capital Tegucigalpa y Comayagüela, conjuntamente.|
+HT|Haití|AM|3|Puerto Príncipe|||
+JM|Jamaica|AM|2|Kingston|||
+KN|San Cristóbal y Nieves|AM|3|Basseterre|||
+LC|Santa Lucía|AM|3|Castries|||
+MX|México|AM|1|Ciudad de México|Mexico;Mexico DF;CDMX||
+NI|Nicaragua|AM|1|Managua|||
+PA|Panamá|AM|1|Panamá|Ciudad de Panama||
+PE|Perú|AM|1|Lima|||
+PY|Paraguay|AM|1|Asunción|||
+SR|Surinam|AM|3|Paramaribo|||
+SV|El Salvador|AM|1|San Salvador|||
+TT|Trinidad y Tobago|AM|3|Puerto España|Port of Spain||
+US|Estados Unidos|AM|1|Washington D. C.|Washington||
+UY|Uruguay|AM|1|Montevideo|||
+VC|San Vicente y las Granadinas|AM|3|Kingstown|||
+VE|Venezuela|AM|1|Caracas|||
+AE|Emiratos Árabes Unidos|AS|1|Abu Dabi|Abu Dhabi||
+AF|Afganistán|AS|2|Kabul|||
+AM|Armenia|AS|3|Ereván|Yerevan;Erevan||Parece Star Wars
+AZ|Azerbaiyán|AS|2|Bakú|||
+BD|Bangladés|AS|3|Daca|Dhaka||
+BH|Baréin|AS|3|Manama|||Terminación de Panamá - Manama
+BN|Brunéi|AS|3|Bandar Seri Begawan|||Seri Tots 88 media
+BT|Bután|AS|3|Timbu|Thimphu;Timphu;Timbú||
+CN|China|AS|1|Pekín|Beijing||
+GE|Georgia|AS|1|Tiflis|Tbilisi;Tbilis||
+ID|Indonesia|AS|2|Yakarta|Jakarta|Nusantara es la capital proyectada, pero el traslado aún depende de un decreto presidencial.|
+IL|Israel|AS|1|Jerusalén||Israel la declara su capital, pero la mayoría de países no la reconoce como tal y tiene su embajada en Tel Aviv.|
+IN|India|AS|1|Nueva Delhi|New Delhi;Delhi||
+IQ|Irak|AS|2|Bagdad|||
+IR|Irán|AS|2|Teherán|||
+JO|Jordania|AS|3|Amán|Amman||Jordania aman el Petra
+JP|Japón|AS|1|Tokio|Tokyo||
+KG|Kirguistán|AS|3|Biskek|Bishkek||Parece un bistec
+KH|Camboya|AS|3|Nom Pen|Phnom Penh;Phnom Pen||
+KP|Corea del Norte|AS|1|Pionyang|Pyongyang;Piongyang||
+KR|Corea del Sur|AS|1|Seúl|Seoul||
+KW|Kuwait|AS|2|Kuwait|Ciudad de Kuwait||
+KZ|Kazajistán|AS|2|Astaná|Astana|Se llamó Nursultán entre 2019 y 2022.|
+LA|Laos|AS|3|Vientián|Vientiane||
+LB|Líbano|AS|3|Beirut|||
+LK|Sri Lanka|AS|3|Kotte|Sri Jayawardenepura Kotte;Sri Jayewardenepura Kotte;Sri Jayawardenapura Kotte;Colombo|Su nombre completo es Sri Jayawardenepura Kotte. Colombo es la mayor ciudad y la capital comercial. Valen las dos.|
+MM|Myanmar (Birmania)|AS|3|Naipyidó|Naypyidaw;Naipyidaw;Naipido|Sustituyó a Rangún en 2005.|
+MN|Mongolia|AS|1|Ulán Bator|Ulaanbaatar||
+MV|Maldivas|AS|3|Malé|||
+MY|Malasia|AS|2|Kuala Lumpur||Putrajaya es la sede administrativa del Gobierno.|
+NP|Nepal|AS|2|Katmandú|Kathmandu||
+OM|Omán|AS|3|Mascate|Muscat||
+PH|Filipinas|AS|3|Manila|||
+PK|Pakistán|AS|3|Islamabad|||Muy parecido a Turkmenistán, que es Asjabad
+PS|Palestina|AS|2|Jerusalén Este|Ramala;Ramallah;Jerusalen;Jerusalen Oriental|Palestina proclama Jerusalén Este como capital; la sede administrativa está en Ramala. Valen las dos.|
+QA|Catar|AS|1|Doha|||
+SA|Arabia Saudí|AS|2|Riad|Riyadh;Riyad||
+SG|Singapur|AS|1|Singapur|Singapore||
+SY|Siria|AS|2|Damasco|||
+TH|Tailandia|AS|1|Bangkok|||
+TJ|Tayikistán|AS|3|Dusambé|Dushanbe||
+TL|Timor Oriental|AS|3|Dili|||Dile que bailando te conocí
+TM|Turkmenistán|AS|3|Asjabad|Ashgabat;Asgabat||
+TR|Turquía|AS|1|Ankara|||
+UZ|Uzbekistán|AS|3|Taskent|Tashkent||
+VN|Vietnam|AS|3|Hanói|Hanoi||
+YE|Yemen|AS|3|Saná|Sanaa|Los hutíes controlan Saná; el Gobierno reconocido internacionalmente opera desde Adén.|
+AD|Andorra|EU|1|Andorra la Vieja|Andorra la Vella;Andorra||
+AL|Albania|EU|1|Tirana|||
+AT|Austria|EU|1|Viena|||
+BA|Bosnia y Herzegovina|EU|1|Sarajevo|||
+BE|Bélgica|EU|1|Bruselas|||
+BG|Bulgaria|EU|1|Sofía|||
+BY|Bielorrusia|EU|1|Minsk|||
+CH|Suiza|EU|1|Berna|||
+CY|Chipre|EU|1|Nicosia|||
+CZ|Chequia|EU|1|Praga|||
+DE|Alemania|EU|1|Berlín|||
+DK|Dinamarca|EU|1|Copenhague|||
+EE|Estonia|EU|1|Tallin|Tallinn||
+ES|España|EU|1|Madrid|||
+FI|Finlandia|EU|1|Helsinki|||
+FR|Francia|EU|1|París|||
+GB|Reino Unido|EU|1|Londres|||
+GR|Grecia|EU|1|Atenas|||
+HR|Croacia|EU|1|Zagreb|||
+HU|Hungría|EU|1|Budapest|||
+IE|Irlanda|EU|1|Dublín|||
+IS|Islandia|EU|1|Reikiavik|Reykjavik||
+IT|Italia|EU|1|Roma|||
+LI|Liechtenstein|EU|1|Vaduz|||
+LT|Lituania|EU|1|Vilna|Vilnius;Vilnus||
+LU|Luxemburgo|EU|1|Luxemburgo|Ciudad de Luxemburgo||
+LV|Letonia|EU|1|Riga|||
+MC|Mónaco|EU|1|Mónaco|||
+MD|Moldavia|EU|1|Chisináu|Chisinau;Kishinev;Quisinau||
+ME|Montenegro|EU|1|Podgorica|||
+MK|Macedonia del Norte|EU|1|Skopie|Skopje;Escopia||
+MT|Malta|EU|1|La Valeta|Valeta;La Valletta;Valletta||
+NL|Países Bajos|EU|1|Ámsterdam||Ámsterdam es la capital constitucional, aunque el Gobierno tiene su sede en La Haya.|
+NO|Noruega|EU|1|Oslo|||
+PL|Polonia|EU|1|Varsovia|||
+PT|Portugal|EU|1|Lisboa|||
+RO|Rumanía|EU|1|Bucarest|||
+RS|Serbia|EU|1|Belgrado|||
+RU|Rusia|EU|1|Moscú|||
+SE|Suecia|EU|1|Estocolmo|||
+SI|Eslovenia|EU|1|Liubliana|Ljubljana||
+SK|Eslovaquia|EU|1|Bratislava|||
+SM|San Marino|EU|1|San Marino|Ciudad de San Marino||
+UA|Ucrania|EU|1|Kiev|Kyiv||
+VA|Ciudad del Vaticano|EU|1|Ciudad del Vaticano|Vaticano||
+AU|Australia|OC|1|Camberra|Canberra||
+FJ|Fiyi|OC|3|Suva|||
+FM|Micronesia|OC|3|Palikir|||Parece Paquirri
+KI|Kiribati|OC|3|Tarawa|Tarawa Sur;South Tarawa;Bairiki||
+MH|Islas Marshall|OC|3|Majuro|||
+NR|Nauru|OC|3|Yaren||No tiene capital oficial: el Gobierno está en el distrito de Yaren.|
+NZ|Nueva Zelanda|OC|1|Wellington|||
+PG|Papúa Nueva Guinea|OC|3|Port Moresby|Puerto Moresby||
+PW|Palaos|OC|3|Ngerulmud|Melekeok|Es la capital desde 2006, en el estado de Melekeok. Antes lo era Koror.|
+SB|Islas Salomón|OC|3|Honiara|||
+TO|Tonga|OC|3|Nukualofa|Nuku'alofa||
+TV|Tuvalu|OC|3|Funafuti|Fongafale|Funafuti es el atolón capital; Fongafale, su islote principal. Valen las dos.|
+VU|Vanuatu|OC|3|Port Vila|||Hay Port Vila y Port Louis
+WS|Samoa|OC|3|Apia|||

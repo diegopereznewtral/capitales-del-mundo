@@ -1,0 +1,268 @@
+# país|español|inglés. Base: archivo del World Factbook. Con * delante: dato de otra procedencia, comprobado aparte
+AO|La provincia de Cabinda está separada del resto del país por la República Democrática del Congo.|Cabinda province is cut off from the rest of the country by the DR Congo.
+AO|Su nombre viene de «ngola», el título de los reyes de Ndongo.|Its name comes from “ngola”, the title held by the kings of Ndongo.
+AO|Su animal nacional es la palanca negra gigante, un antílope.|Its national animal is the giant black sable, an antelope.
+BF|Su nombre significa «tierra de los hombres íntegros».|Its name means “land of upright people”.
+BF|La letra de su himno la escribió un presidente que tocaba la guitarra.|Its anthem was written by a president who played the guitar.
+BF|Lo cruzan tres ríos con nombre de color: el Volta Negro, el Rojo y el Blanco.|Three rivers with colour names cross it: the Black, Red and White Volta.
+BI|Aquí nace la fuente más remota del Nilo Blanco.|The most remote headstream of the White Nile rises here.
+BI|En su idioma, «bu-» indica el país y «ba-» la gente: Burundi y barundi.|In its language “bu-” marks the country and “ba-” the people: Burundi and Barundi.
+BI|Las tres estrellas de su bandera representan a sus principales grupos étnicos.|The three stars on its flag stand for its main ethnic groups.
+BJ|Se llamó Dahomey, como el antiguo reino de la zona.|It used to be called Dahomey, after the old kingdom there.
+BJ|Cotonú significa «desembocadura del río de la muerte» en lengua fon.|Cotonou means “mouth of the river of death” in the Fon language.
+BJ|Porto Novo es «puerto nuevo» en portugués.|Porto-Novo is Portuguese for “new port”.
+BW|El desierto del Kalahari ocupa cerca del 70 % del país.|The Kalahari Desert covers about 70% of the country.
+BW|El delta del Okavango es uno de los mayores deltas interiores del mundo: no llega al mar.|The Okavango is one of the world’s largest inland deltas: it never reaches the sea.
+BW|Las franjas blancas y negras de su bandera simbolizan la armonía racial.|The black and white bands on its flag stand for racial harmony.
+CD|Es el segundo país más grande de África, tras Argelia.|It is Africa’s second-largest country, after Algeria.
+CD|Su capital se llamó Léopoldville hasta 1966, por el rey belga Leopoldo II.|Its capital was called Léopoldville until 1966, after Belgium’s King Leopold II.
+CD|Se llamó Zaire, y recuperó su himno de 1960 en 1997.|It was once called Zaire, and brought back its 1960 anthem in 1997.
+CF|Está casi en el centro exacto de África.|It sits almost exactly at the centre of Africa.
+CF|Bangui significa «rápidos», por los del río Ubangui.|Bangui means “rapids”, after those on the Ubangi River.
+CF|Su bandera junta los colores panafricanos con los de Francia.|Its flag blends pan-African colours with those of France.
+CG|Su capital lleva el nombre de un explorador: Pierre Savorgnan de Brazza.|Its capital is named after an explorer, Pierre Savorgnan de Brazza.
+CG|Alrededor del 70 % de la población vive en Brazzaville, Pointe-Noire o junto al tren que las une.|About 70% of people live in Brazzaville, Pointe-Noire or along the railway between them.
+CG|Recuperó en 1991 el himno que había adoptado en 1959.|In 1991 it restored the anthem it had adopted in 1959.
+CI|Pide desde 1986 que se use su nombre en francés, Côte d’Ivoire, en todos los idiomas.|Since 1986 it has asked for its French name, Côte d’Ivoire, to be used in every language.
+CI|Su capital debe el nombre a la reina Yamoussou.|Its capital is named after Queen Yamoussou.
+CI|Su himno se llama «La Abiyanesa», por la antigua capital.|Its anthem is “L’Abidjanaise”, after the former capital.
+CM|Su nombre viene de «río de los camarones»: así lo llamaron los portugueses.|Its name comes from “river of prawns”, as Portuguese explorers called it.
+CM|El monte Camerún, de más de 4.000 metros, es un volcán activo.|Mount Cameroon, over 4,000 metres high, is an active volcano.
+CM|Lo apodan la bisagra de África por su posición en el continente.|It is nicknamed the hinge of Africa for its position on the continent.
+CV|Su nombre es el de un cabo que no está en el país, sino en Senegal.|It is named after a cape that is not in the country but in Senegal.
+CV|Forma la Macaronesia con Canarias, Madeira y Azores.|With the Canaries, Madeira and the Azores it makes up Macaronesia.
+CV|Las diez estrellas de su bandera son sus diez islas principales.|The ten stars on its flag are its ten main islands.
+DJ|El lago Assal, a unos 155 metros bajo el nivel del mar, es el punto más bajo de África.|Lake Assal, some 155 metres below sea level, is Africa’s lowest point.
+DJ|Está junto a una de las rutas marítimas más transitadas del mundo.|It sits beside one of the world’s busiest shipping lanes.
+DJ|El azul de su bandera representa también a los somalíes issa y el verde, a los afar.|On its flag, blue also stands for the Issa Somali and green for the Afar.
+DZ|Es el país más grande de África, y cerca del 80 % es desierto.|It is Africa’s largest country, and about 80% of it is desert.
+DZ|La letra de su himno se escribió en la cárcel.|The words of its anthem were written in prison.
+DZ|En Tassili n’Ajjer hay pinturas rupestres de cuando el Sáhara era verde.|Tassili n’Ajjer has rock paintings from when the Sahara was green.
+EG|El Cairo significa «la victoriosa», y se vincula con el nombre árabe de Marte.|Cairo means “the victorious”, and is linked to the Arabic name for Mars.
+EG|En árabe el país se llama Misr.|In Arabic the country is called Misr.
+EG|La península del Sinaí es el único puente de tierra entre África y Asia.|The Sinai Peninsula is the only land bridge between Africa and Asia.
+ER|Su nombre viene del griego y se refiere al mar Rojo.|Its name comes from Greek and refers to the Red Sea.
+ER|Según la tradición, Asmara recuerda a las mujeres que lograron unir a cuatro clanes.|By tradition, Asmara recalls the women who got four clans to unite.
+ER|El camello es su símbolo nacional.|The camel is its national symbol.
+ET|Es el país sin salida al mar más poblado del mundo.|It is the world’s most populous landlocked country.
+ET|Adís Abeba significa «flor nueva» en amárico.|Addis Ababa means “new flower” in Amharic.
+ET|El Nilo Azul nace aquí, en el lago Tana.|The Blue Nile rises here, in Lake Tana.
+GA|Libreville, «ciudad libre», la fundaron esclavos liberados en 1849.|Libreville, “free town”, was founded by freed slaves in 1849.
+GA|Su nombre viene del portugués «gabão», capa, quizá por la forma del estuario del Komo.|Its name comes from Portuguese “gabão”, a cloak, perhaps for the shape of the Komo estuary.
+GA|La franja amarilla de su bandera representa el ecuador, que cruza el país.|The gold band on its flag stands for the equator, which crosses the country.
+GH|El lago Volta es el mayor embalse del mundo por superficie.|Lake Volta is the world’s largest reservoir by surface area.
+GH|Acra viene de una palabra acana que significa «hormiga».|Accra comes from an Akan word meaning “ant”.
+GH|En época colonial se llamaba Costa de Oro.|In colonial times it was called the Gold Coast.
+GM|Es el país más pequeño de la África continental.|It is the smallest country on the African mainland.
+GM|Senegal lo rodea por completo, salvo en la costa.|Senegal surrounds it entirely, except on the coast.
+GM|El nombre de Banjul nació, según se cuenta, de un malentendido con los portugueses.|Banjul’s name is said to come from a misunderstanding with the Portuguese.
+GN|El río Níger nace en sus montañas.|The Niger River rises in its highlands.
+GN|Conakri viene de una expresión susu que significa «sobre el agua».|Conakry comes from a Susu phrase meaning “over the water”.
+GN|Comparte con Costa de Marfil el monte Nimba, el punto más alto de ambos países.|It shares Mount Nimba, the highest point of both countries, with Ivory Coast.
+GQ|Pese a su nombre, el ecuador no pasa por su territorio.|Despite its name, the equator does not cross its territory.
+GQ|Malabo se llamó Santa Isabel, por la reina Isabel II de España.|Malabo used to be called Santa Isabel, after Spain’s Queen Isabella II.
+GQ|*Es el único país africano de la ONU con el español como lengua oficial.|*It is the only African UN member with Spanish as an official language.
+GW|Añade el nombre de su capital para distinguirse de la vecina Guinea.|It adds its capital’s name to tell itself apart from neighbouring Guinea.
+GW|La música de su himno es de un compositor chino, Xiao He.|Its anthem’s music is by a Chinese composer, Xiao He.
+GW|Es un país muy llano: su punto más alto no llega a 300 metros.|It is very flat: its highest point is under 300 metres.
+KE|Nairobi viene de una expresión masái que significa «aguas frescas».|Nairobi comes from a Maasai expression meaning “cool waters”.
+KE|Tiene glaciares cerca del ecuador, en el monte Kenia.|It has glaciers near the equator, on Mount Kenya.
+KE|El país toma su nombre de una montaña, la segunda más alta de África.|The country is named after a mountain, Africa’s second highest.
+KM|Su nombre viene del árabe «al qamar», la luna.|Its name comes from the Arabic “al qamar”, the moon.
+KM|Moroni significa «en el lugar del fuego»: está bajo el volcán Karthala.|Moroni means “at the place of fire”: it lies below the Karthala volcano.
+KM|Es el único país de la Liga Árabe situado entero en el hemisferio sur.|It is the only Arab League country entirely in the Southern Hemisphere.
+LR|Monrovia se llama así por James Monroe, presidente de Estados Unidos.|Monrovia is named after James Monroe, a president of the United States.
+LR|Su nombre viene del latín «liber», libre: nació como hogar para afroamericanos liberados.|Its name comes from Latin “liber”, free: it was founded as a home for freed African Americans.
+LR|El autor de su himno llegó a ser presidente del país.|The author of its anthem went on to become the country’s president.
+LS|Está rodeado por completo por Sudáfrica.|It is completely surrounded by South Africa.
+LS|Más del 80 % del país está por encima de los 1.800 metros.|More than 80% of the country is above 1,800 metres.
+LS|En su bandera aparece el mokorotlo, el sombrero tradicional basoto.|Its flag shows the mokorotlo, the traditional Basotho hat.
+LY|Más del 90 % del país es desierto o semidesierto.|More than 90% of the country is desert or semi-desert.
+LY|Trípoli significa «tres ciudades» en griego.|Tripoli means “three cities” in Greek.
+LY|En pleno Sáhara está el volcán Waw an Namus, «oasis de los mosquitos».|Deep in the Sahara is the volcano Waw an Namus, “oasis of mosquitoes”.
+MA|En árabe se llama Al Maghrib, «el oeste».|In Arabic it is called Al Maghrib, “the west”.
+MA|Su nombre en español viene de Marrakech, la antigua capital.|Its name in Spanish and English comes from Marrakesh, the former capital.
+MA|El Toubkal, en el Atlas, supera los 4.160 metros.|Toubkal, in the Atlas, rises above 4,160 metres.
+MG|Cerca del 90 % de su flora y su fauna no existe en ningún otro lugar.|About 90% of its plants and animals are found nowhere else.
+MG|Es la cuarta isla más grande del mundo.|It is the world’s fourth-largest island.
+MG|Antananarivo significa «ciudad de los mil», por los soldados que la custodiaban.|Antananarivo means “city of the thousand”, after the soldiers who guarded it.
+ML|Toma su nombre del Imperio de Mali, de los siglos XIII a XVI.|It is named after the Mali Empire of the 13th to 16th centuries.
+ML|La Gran Mezquita de Djenné es uno de sus símbolos.|The Great Mosque of Djenné is one of its symbols.
+ML|El nombre de Bamako puede referirse a un cocodrilo.|The name Bamako may refer to a crocodile.
+MR|Una de las teorías sobre Nuakchot dice que significa «lugar de los vientos».|One theory says Nouakchott means “place of the winds”.
+MR|Su nombre viene de un antiguo reino del norte de África, Mauretania.|It is named after an ancient North African kingdom, Mauretania.
+MR|El amarillo de su bandera representa las arenas del Sáhara.|The yellow on its flag stands for the sands of the Sahara.
+MU|Fue el hogar del dodo, un ave extinta que no volaba.|It was home to the dodo, an extinct flightless bird.
+MU|Debe su nombre a un príncipe neerlandés, Mauricio de Nassau.|It is named after a Dutch prince, Maurice of Nassau.
+MU|Está rodeado casi por completo de arrecifes de coral.|It is almost entirely ringed by coral reefs.
+MW|Su lago tiene más especies de peces que ningún otro del mundo.|Its lake has more fish species than any other in the world.
+MW|Su nombre viene del pueblo maravi, palabra que significa «llamas».|It is named after the Maravi people, a word meaning “flames”.
+MW|El lago Malaui mide unos 580 kilómetros de largo.|Lake Malawi is some 580 kilometres long.
+MZ|En su bandera hay un fusil, una azada y un libro.|Its flag shows a rifle, a hoe and a book.
+MZ|Se llama así por una isla que gobernó Musa bin Bique, un comerciante árabe.|It is named after an island ruled by Mussa bin Bique, an Arab trader.
+MZ|Cambió de himno en 2002 para reflejar su sistema multipartidista.|It changed its anthem in 2002 to reflect multi-party politics.
+NA|El desierto del Namib está considerado el más antiguo del mundo.|The Namib is considered the oldest desert in the world.
+NA|«Namib» significa «lugar donde no hay nada».|“Namib” means “an area where there is nothing”.
+NA|Windhoek quiere decir «esquina del viento» en afrikáans.|Windhoek means “windy corner” in Afrikaans.
+NE|Cuatro quintas partes del país son desierto.|Four fifths of the country is desert.
+NE|Es uno de los países más calurosos del mundo.|It is one of the hottest countries in the world.
+NE|Estrenó himno en 2023; el anterior era de 1961.|It got a new anthem in 2023; the previous one dated from 1961.
+NG|Abuya se construyó para ser la capital.|Abuja was purpose-built to be the capital.
+NG|Cambió de himno en 2024.|It changed its anthem in 2024.
+NG|Níger y Nigeria deben su nombre al mismo río.|Niger and Nigeria are named after the same river.
+RW|Kigali toma su nombre del monte vecino.|Kigali is named after the nearby mountain.
+RW|El volcán Karisimbi, su techo, pasa de los 4.500 metros.|Its highest point, the Karisimbi volcano, tops 4,500 metres.
+RW|Uno de sus símbolos es una cesta tejida con tapa en punta.|One of its symbols is a woven basket with a peaked lid.
+SC|Es el país más pequeño de África en superficie y en población.|It is Africa’s smallest country by both area and population.
+SC|De aquí es el coco de mar, uno de sus símbolos nacionales.|It is home to the coco de mar, one of its national symbols.
+SC|Lleva el nombre de un ministro de Finanzas francés, Moreau de Séchelles.|It is named after a French finance minister, Moreau de Séchelles.
+SD|El Nilo Blanco y el Nilo Azul se unen en Jartum.|The White Nile and the Blue Nile meet in Khartoum.
+SD|El nombre de Jartum se relaciona con la trompa de un elefante, por la forma del terreno.|Khartoum’s name is linked to an elephant’s trunk, for the shape of the land.
+SD|El ave secretario es su símbolo nacional.|The secretary bird is its national symbol.
+SL|Significa «montañas del león».|Its name means “lion mountains”.
+SL|Freetown, «ciudad libre», nació como refugio de afroamericanos libres y liberados.|Freetown began as a haven for free-born and freed African Americans.
+SL|En su costa pueden caer casi 5 metros de lluvia al año.|Its coast can get almost 5 metres of rain a year.
+SN|Es el país más occidental de la África continental.|It is the westernmost country on the African mainland.
+SN|La letra de su himno es de su primer presidente, el poeta Léopold Sédar Senghor.|Its anthem was written by its first president, the poet Léopold Sédar Senghor.
+SN|Dakar viene de la palabra wólof para el tamarindo.|Dakar comes from the Wolof word for the tamarind tree.
+SO|El azul de su bandera se inspiró en el de la ONU.|The blue of its flag was inspired by that of the UN.
+SO|Ocupa la punta del Cuerno de África.|It occupies the tip of the Horn of Africa.
+SO|El leopardo es su símbolo nacional.|The leopard is its national symbol.
+SS|*Es uno de los países más jóvenes del mundo: se independizó en 2011.|*It is one of the world’s youngest countries: it became independent in 2011.
+SS|El Sudd, un pantano del Nilo Blanco, puede cubrir el 15 % del país.|The Sudd, a White Nile swamp, can cover 15% of the country.
+SS|Eligió su himno en un concurso nacional.|It chose its anthem in a national contest.
+ST|Es el segundo país más pequeño de África.|It is Africa’s second-smallest country.
+ST|Sus islas forman parte de una cadena de volcanes extintos.|Its islands belong to a chain of extinct volcanoes.
+ST|El amarillo de su bandera representa el cacao.|The yellow on its flag stands for cocoa.
+SZ|Está rodeado casi por completo por Sudáfrica.|It is almost completely surrounded by South Africa.
+SZ|Debe su nombre al rey Mswati II, del siglo XIX.|It is named after the 19th-century King Mswati II.
+SZ|El león y el elefante son sus símbolos nacionales.|The lion and the elephant are its national symbols.
+TD|Toma su nombre de un lago: «Chad» significa «gran extensión de agua».|It is named after a lake: “Chad” means “large body of water”.
+TD|Su bandera es casi idéntica a la de Rumanía.|Its flag is almost identical to Romania’s.
+TD|Los lagos de Ounianga, en pleno desierto, son un resto del Sáhara verde.|The Ounianga lakes, deep in the desert, are a remnant of the green Sahara.
+TG|Togo significa, más o menos, «orilla del agua» en ewé.|Togo means, roughly, “water’s shore” in Ewe.
+TG|El nombre de Lomé se explica como «pequeño mercado».|Lomé’s name is explained as “little market”.
+TG|Las cinco franjas de su bandera son sus cinco regiones.|The five stripes on its flag are its five regions.
+TN|Su país y su capital comparten nombre en español y en árabe.|In Spanish and Arabic, the country and its capital share a name.
+TN|El compositor de su himno firmó también el de Emiratos Árabes Unidos.|The composer of its anthem also wrote that of the United Arab Emirates.
+TN|El nombre de su capital se asocia a veces a la diosa fenicia Tanit.|Its capital’s name is sometimes linked to the Phoenician goddess Tanit.
+TZ|Su nombre junta los de Tanganica y Zanzíbar, unidos en 1964.|Its name joins Tanganyika and Zanzibar, which united in 1964.
+TZ|El Kilimanjaro, de 5.895 metros, es la montaña más alta de África.|Kilimanjaro, at 5,895 metres, is Africa’s highest mountain.
+TZ|Su himno comparte melodía con el de Zambia y con parte del de Sudáfrica.|Its anthem shares a tune with Zambia’s and part of South Africa’s.
+UG|Kampala debe su nombre, según se dice, al impala.|Kampala is said to be named after the impala.
+UG|Su himno es uno de los más cortos del mundo.|Its anthem is one of the shortest in the world.
+UG|El ave de su bandera es la grulla coronada gris.|The bird on its flag is the grey crowned crane.
+ZA|Rodea por completo a otro país, Lesoto.|It completely surrounds another country, Lesotho.
+ZA|El punto más al sur de África no es el cabo de Buena Esperanza, sino el de las Agujas.|Africa’s southernmost point is not the Cape of Good Hope but Cape Agulhas.
+ZA|Su himno combina los dos que tuvo antes.|Its anthem combines its two previous ones.
+ZM|Su nombre viene del río Zambeze.|Its name comes from the Zambezi River.
+ZM|El lago Kariba, compartido con Zimbabue, es el mayor embalse del mundo por volumen.|Lake Kariba, shared with Zimbabwe, is the world’s largest reservoir by volume.
+ZM|Lusaka se llama así por el jefe de una aldea.|Lusaka is named after a village headman.
+ZW|Su nombre significa «casas de piedra», por las ruinas de Gran Zimbabue.|Its name means “houses of stone”, after the ruins of Great Zimbabwe.
+ZW|En plena crecida, las cataratas Victoria son la mayor cortina de agua del mundo.|In full flood, Victoria Falls is the world’s largest curtain of falling water.
+ZW|Harare recuerda a un jefe shona cuyo nombre significaba «el que no duerme».|Harare recalls a Shona chief whose name meant “he who does not sleep”.
+AG|Colón la bautizó por una iglesia de Sevilla, Santa María de la Antigua.|Columbus named it after a church in Seville, Santa María de la Antigua.
+AG|Barbuda significa «barbuda»: quizá por los líquenes de sus higueras.|Barbuda is Spanish for “bearded”, perhaps for its lichen-covered fig trees.
+AG|El gamo es su animal nacional.|The fallow deer is its national animal.
+AR|Su nombre viene de la plata: del latín «argentum».|Its name comes from silver: Latin “argentum”.
+AR|El Aconcagua es la montaña más alta de América.|Aconcagua is the highest mountain in the Americas.
+AR|El sol de su bandera es el Sol de Mayo, por la revolución de 1810.|The sun on its flag is the Sun of May, after the 1810 revolution.
+BB|Su nombre significa «los barbudos», quizá por sus higueras.|Its name means “the bearded ones”, perhaps for its fig trees.
+BB|Es la isla más oriental del Caribe.|It is the easternmost Caribbean island.
+BB|En su bandera está el tridente de Neptuno.|Neptune’s trident appears on its flag.
+BO|Debe su nombre a Simón Bolívar.|It is named after Simón Bolívar.
+BO|Comparte con Perú el Titicaca, considerado el lago navegable más alto del mundo.|It shares Titicaca, regarded as the world’s highest navigable lake, with Peru.
+BO|Sucre lleva el nombre de su segundo presidente, Antonio José de Sucre.|Sucre is named after its second president, Antonio José de Sucre.
+BR|Su nombre viene de un árbol, el palo brasil, del que se sacaba tinte rojo.|It is named after a tree, brazilwood, used to make red dye.
+BR|Tiene frontera con todos los países de Sudamérica, salvo Chile y Ecuador.|It borders every South American country except Chile and Ecuador.
+BR|Antes de Brasilia, en 1960, fueron capital Salvador y Río de Janeiro.|Before Brasília, in 1960, Salvador and Rio de Janeiro were the capital.
+BS|Su nombre quizá venga del español «baja mar».|Its name may come from the Spanish “baja mar”, shallow sea.
+BS|Su punto más alto mide solo 64 metros.|Its highest point is only 64 metres.
+BS|Entre sus símbolos nacionales están el flamenco y el marlín azul.|Its national symbols include the flamingo and the blue marlin.
+BZ|Es el único país de Centroamérica sin costa en el Pacífico.|It is the only Central American country without a Pacific coast.
+BZ|Belmopán junta los nombres de dos ríos: el Belice y el Mopán.|Belmopan joins the names of two rivers: the Belize and the Mopan.
+BZ|El tapir es su animal nacional.|The tapir is its national animal.
+CA|Tiene al menos dos millones de lagos.|It has at least two million lakes.
+CA|Cerca del 90 % de sus habitantes vive a menos de 160 km de Estados Unidos.|About 90% of its people live within 160 km of the United States.
+CA|Su nombre viene de «kanata», aldea en lengua iroquesa.|Its name comes from “kanata”, an Iroquoian word for village.
+CL|Es el país más largo del mundo de norte a sur.|It is the world’s longest country from north to south.
+CL|El Ojos del Salado, en la frontera argentina, es el volcán más alto del mundo.|Ojos del Salado, on the Argentine border, is the world’s highest volcano.
+CL|El desierto de Atacama está considerado el más seco del mundo, sin contar los polares.|The Atacama is considered the world’s driest desert, polar ones aside.
+CO|Es el único país de Sudamérica con costa en el Pacífico y en el Caribe.|It is the only South American country with coasts on both the Pacific and the Caribbean.
+CO|Debe su nombre a Cristóbal Colón.|It is named after Christopher Columbus.
+CO|La letra de su himno la escribió un presidente, Rafael Núñez.|Its anthem was written by a president, Rafael Núñez.
+CR|Su nombre significa eso mismo, costa rica: así la vio Colón en 1502.|Its name means “rich coast”: that is how Columbus saw it in 1502.
+CR|*No tiene ejército desde 1948.|*It has had no army since 1948.
+CR|San José tiene cuatro volcanes cerca.|San José has four volcanoes nearby.
+CU|Es el país más grande del Caribe.|It is the largest country in the Caribbean.
+CU|El autor de su himno, Perucho Figueredo, luchó contra España y fue capturado en 1870.|The author of its anthem, Perucho Figueredo, fought Spain and was captured in 1870.
+CU|El nombre completo de su capital es San Cristóbal de La Habana.|Its capital’s full name is San Cristóbal de La Habana.
+DM|Se llama así porque Colón la avistó un domingo de 1493.|It got its name because Columbus sighted it on a Sunday in 1493.
+DM|Tiene un lago hirviente, uno de los mayores del mundo.|It has a boiling lake, one of the largest in the world.
+DM|En su bandera hay un loro, la amazona imperial o sisserou.|Its flag features a parrot, the sisserou.
+DO|Tiene la montaña más alta del Caribe, el pico Duarte.|It has the Caribbean’s highest mountain, Pico Duarte.
+DO|El lago Enriquillo es el mayor del Caribe y su punto más bajo.|Lake Enriquillo is the Caribbean’s largest lake and its lowest point.
+DO|El escudo de su bandera muestra una Biblia abierta.|The coat of arms on its flag shows an open Bible.
+EC|Se llama así por la línea del ecuador.|It is named after the equator.
+EC|*La cima del Chimborazo es el punto de la superficie más alejado del centro de la Tierra.|*The summit of Chimborazo is the point on the surface farthest from the Earth’s centre.
+EC|Quito toma su nombre de los quitus, un pueblo precolombino.|Quito is named after the Quitu, a pre-Columbian people.
+GD|Las siete estrellas de su bandera son sus divisiones; la central, la capital.|The seven stars on its flag are its divisions; the central one is the capital.
+GD|En su bandera aparece una nuez moscada.|A nutmeg appears on its flag.
+GD|La paloma de Granada es su ave nacional.|The Grenada dove is its national bird.
+GT|En su bandera está el quetzal, su ave nacional.|Its flag shows the quetzal, its national bird.
+GT|El volcán Tajumulco es el punto más alto de Centroamérica.|The Tajumulco volcano is the highest point in Central America.
+GT|Un poeta cubano escribió la letra de su himno y la envió de forma anónima al concurso.|A Cuban poet wrote its anthem and entered it in the contest anonymously.
+GY|Su nombre quizá signifique «tierra de agua».|Its name may mean “land of water”.
+GY|Georgetown recuerda al rey Jorge III.|Georgetown recalls King George III.
+GY|*Es el único país de Sudamérica con el inglés como lengua oficial.|*It is the only South American country with English as its official language.
+HN|Su nombre alude a la profundidad de sus aguas en la bahía de Trujillo.|Its name refers to the depth of its waters in the Bay of Trujillo.
+HN|Las estrellas de su bandera son los cinco países de la antigua Federación Centroamericana.|The stars on its flag are the five countries of the old Central American federation.
+HN|El guacamayo rojo es su ave nacional.|The scarlet macaw is its national bird.
+HT|Su nombre significa «tierra de montañas» en arahuaco.|Its name means “land of mountains” in Arawak.
+HT|Comparte isla, La Española, con la República Dominicana.|It shares an island, Hispaniola, with the Dominican Republic.
+HT|Puerto Príncipe se llama así, probablemente, por un barco: el Prince.|Port-au-Prince was probably named after a ship, the Prince.
+JM|Su nombre viene del arahuaco «xaymaca», tierra de bosques y agua.|Its name comes from Arawak “xaymaca”, land of wood and water.
+JM|Es la tercera isla más grande del Caribe.|It is the third-largest island in the Caribbean.
+JM|Su ave nacional es un colibrí de cola muy larga.|Its national bird is a hummingbird with a very long tail.
+KN|Es el país más pequeño de América en superficie y población.|It is the smallest country in the Americas by area and population.
+KN|Sus dos islas están separadas por un canal de unos 3 kilómetros, Los Estrechos.|A channel about 3 kilometres wide, The Narrows, separates its two islands.
+KN|San Cristóbal tiene forma de bate de béisbol, y Nieves, de pelota.|Saint Kitts is shaped like a baseball bat, and Nevis like a ball.
+LC|Debe su nombre a una mujer: santa Lucía de Siracusa.|It is named after a woman: Saint Lucy of Syracuse.
+LC|Los Pitons, dos picos volcánicos, son su símbolo.|The Pitons, two volcanic peaks, are its symbol.
+LC|Castries lleva el nombre de un ministro de Marina francés.|Castries is named after a French navy minister.
+MX|*Las cuevas inundadas más largas del mundo están en Yucatán.|*The world’s longest flooded caves are on its Yucatán Peninsula.
+MX|Su nombre quizá signifique «el centro de la luna» en náhuatl.|Its name may mean “the centre of the moon” in Nahuatl.
+MX|El Pico de Orizaba, un volcán de más de 5.600 metros, es su cima más alta.|Pico de Orizaba, a volcano over 5,600 metres high, is its highest peak.
+NI|Es el país más grande de Centroamérica.|It is the largest country in Central America.
+NI|Su nombre junta, según se dice, el del cacique Nicarao y «agua».|Its name is said to join that of the chief Nicarao with “agua”, water.
+NI|El lago de Nicaragua es el mayor de Centroamérica.|Lake Nicaragua is the largest in Central America.
+PA|Une dos continentes y, con su canal, dos océanos.|It links two continents and, through its canal, two oceans.
+PA|El águila arpía es su ave nacional.|The harpy eagle is its national bird.
+PA|El rojo y el azul de su bandera son los de sus dos partidos históricos.|The red and blue of its flag are those of its two historic parties.
+PE|La fuente más lejana del Amazonas suele situarse aquí, en el nevado Mismi.|The Amazon’s most distant source is usually placed here, on Nevado Mismi.
+PE|Lima es una deformación española del quechua «Rimaq».|Lima is a Spanish mispronunciation of the Quechua “Rimaq”.
+PE|En su escudo hay una vicuña, pariente de la llama.|Its coat of arms shows a vicuña, a relative of the llama.
+PY|Asunción se fundó el 15 de agosto de 1537, día de la Asunción.|Asunción was founded on 15 August 1537, the feast of the Assumption.
+PY|*Su bandera es distinta por cada lado: cambia el emblema.|*Its flag differs on each side: the emblem changes.
+PY|*Tiene dos lenguas oficiales: el español y el guaraní.|*It has two official languages: Spanish and Guaraní.
+SR|Es el país independiente más pequeño de Sudamérica.|It is the smallest independent country in South America.
+SR|Su himno tiene partes en neerlandés y en sranan tongo.|Its anthem has parts in Dutch and in Sranan Tongo.
+SR|La mayor parte del país es selva tropical.|Most of the country is tropical rainforest.
+SV|Es el país más pequeño de Centroamérica y el único sin costa caribeña.|It is Central America’s smallest country and the only one without a Caribbean coast.
+SV|Su himno dura más de cuatro minutos: es de los más largos del mundo.|Its anthem lasts over four minutes, among the world’s longest.
+SV|Comparte ave nacional con Nicaragua: el torogoz.|It shares its national bird, the turquoise-browed motmot, with Nicaragua.
+TT|El lago de la Brea es el mayor depósito natural de asfalto del mundo.|Pitch Lake is the world’s largest natural reservoir of asphalt.
+TT|Cada isla tiene su ave: el ibis escarlata y el cocrico.|Each island has its own bird: the scarlet ibis and the cocrico.
+TT|El nombre de Tobago quizá venga de «tabaco».|Tobago’s name may come from “tobacco”.
+US|Las 13 franjas de su bandera son las colonias originales, y las 50 estrellas, los estados.|The 13 stripes on its flag are the original colonies, and the 50 stars the states.
+US|América se llama así por el navegante italiano Américo Vespucio.|America is named after the Italian navigator Amerigo Vespucci.
+US|El valle de la Muerte, a 86 metros bajo el nivel del mar, es el punto más bajo de Norteamérica.|Death Valley, 86 metres below sea level, is North America’s lowest point.
+UY|Las nueve franjas de su bandera son sus nueve departamentos originales.|The nine stripes on its flag are its nine original departments.
+UY|Su himno está considerado uno de los más largos del mundo.|Its anthem is regarded as one of the longest in the world.
+UY|Su punto más alto, el cerro Catedral, mide 514 metros.|Its highest point, Cerro Catedral, is 514 metres.
+VC|Lo forman 32 islas y cayos.|It is made up of 32 islands and cays.
+VC|Los tres rombos de su bandera son «las gemas de las Antillas».|The three diamonds on its flag are “the gems of the Antilles”.
+VC|Su punto más alto es un volcán, La Soufrière.|Its highest point is a volcano, La Soufrière.
+VE|Su nombre significa «pequeña Venecia», por las casas sobre pilotes de Maracaibo.|Its name means “little Venice”, after the stilt houses of Maracaibo.
+VE|Tiene el salto del Ángel, la cascada más alta del mundo.|It has Angel Falls, the world’s highest waterfall.
+VE|Los tepuyes, sus montañas de cima plana, tienen especies que no viven en ningún otro sitio.|Its flat-topped mountains, the tepuis, host species found nowhere else.

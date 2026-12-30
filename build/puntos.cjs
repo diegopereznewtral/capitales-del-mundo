@@ -1,0 +1,11 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),o=process.argv[2];http.createServer((q,r)=>{r.setHeader('content-type',q.url.endsWith('json')?'application/json':'text/html;charset=utf-8');r.end(fs.readFileSync('/home/user/capitales/app'+(q.url=='/'?'/index.html':q.url)))}).listen(8311);
+(async()=>{const C=Object.fromEntries(JSON.parse(fs.readFileSync('/home/user/capitales/app/centros.json')).map(c=>[c[0],c.slice(1)]));const b=await chromium.launch();
+const abre=async(c,op)=>{const p=await(await b.newContext(op)).newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.addInitScript(c=>Object.defineProperty(window,'claude',{value:{hot:{ready:f=>f({c,hint:0,miss:0,run:3,v:''}),snapshot(){}}}}),c);await p.goto('http://localhost:8311');await p.waitForTimeout(2300);return p};
+const xy=(p,c)=>p.evaluate(([x,y])=>{const v=document.getElementById('map').view,s=document.getElementById('stage').getBoundingClientRect();return[(x-v.x)/(v.h*v.r)*s.width+s.width/2,((y-v.y)/v.h+v.af)*s.height]},C[c]);
+const M={viewport:{width:402,height:758},deviceScaleFactor:2,hasTouch:true,isMobile:true},P={viewport:{width:1280,height:720}};
+await Promise.all([(async()=>{const p=await abre('US',M);await p.screenshot({path:o+'/pu-us.png'})})(),(async()=>{const p=await abre('BR',{...M,colorScheme:'dark'});await p.screenshot({path:o+'/pu-br.png'})})(),
+(async()=>{const p=await abre('PL',P);const m=await xy(p,'DE');await p.mouse.move(...m,{steps:3});await p.waitForTimeout(400);await p.screenshot({path:o+'/pu-eu.png'});console.log(await p.innerText('#pop'))})(),
+(async()=>{const p=await abre('PE',M);const m=await xy(p,'BR');await p.touchscreen.tap(Math.min(380,m[0]),m[1]);await p.waitForTimeout(700);await p.screenshot({path:o+'/pu-pop.png'});console.log(await p.innerText('#pop'));
+ })(),
+(async()=>{const p=await abre('PE',P);const v=[];for(let i=0;i<4;i++){await p.evaluate(()=>{});await p.fill('#answer','Lima');await p.waitForTimeout(200);v.push(await p.innerText('#say'));if(!i)await p.screenshot({path:o+'/pu-dato.png'});await p.evaluate(()=>0);await p.reload();await p.waitForTimeout(1800)}console.log(v,new Set(v).size)})()]);
+process.exit()})().catch(e=>{console.log(e.message);process.exit(1)})

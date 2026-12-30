@@ -1,0 +1,14 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http');const o=process.argv[2];
+http.createServer((q,r)=>{r.setHeader('content-type',q.url.endsWith('json')?'application/json':'text/html;charset=utf-8');r.end(fs.readFileSync('/home/user/capitales/app'+(q.url=='/'?'/index.html':q.url)))}).listen(8251);
+(async()=>{const b=await chromium.launch();for(const[w,h,d]of[[390,760,3],[1920,1080,2]]){const x=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:d,hasTouch:true}),p=await x.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{window.K=0;const f=CanvasRenderingContext2D.prototype.fill;CanvasRenderingContext2D.prototype.fill=function(a,...r){if(a instanceof Path2D)K++;return f.call(this,a,...r)};localStorage.capitales='{}';Object.defineProperty(window,'claude',{value:{hot:{ready:f=>f({c:'FJ',hint:0,miss:0,run:3,v:''}),snapshot(){}}}})});
+await p.goto('http://localhost:8251');await p.waitForTimeout(2500);
+const idle=async n=>{const a=await p.evaluate(()=>K);await p.waitForTimeout(700);const z=await p.evaluate(()=>K);console.log(a>0&&a==z?'bien':'MAL','reposo',w,n,z-a)};
+// ¿coincide lo que se ve con la vista? la lámina de arriba cubre la pantalla y va a escala 1:1
+const cubre=async n=>{const r=await p.evaluate(()=>{const c=[...document.querySelectorAll('#map canvas')].filter(c=>c.style.display=='block'&&c.style.zIndex!=3).sort((a,b)=>b.style.zIndex-a.style.zIndex)[0],s=document.getElementById('stage').getBoundingClientRect(),b=c.getBoundingClientRect();return[b.left<=s.left+1&&b.right>=s.right-1,b.width*devicePixelRatio/c.width,document.getElementById('map').view.x]});console.log(r[0]&&Math.abs(r[1]-1)<.01?'bien':'MAL','nitidez',w,n,r.map(v=>+(+v).toFixed(3)).join(' '))};
+await idle('inicio');await cubre('inicio');const y=h*.3;
+for(let i=0;i<9;i++){await p.mouse.move(w*.9,y);await p.mouse.down();for(let k=1;k<=8;k++){await p.mouse.move(w*(.9-.8*k/8),y);await p.waitForTimeout(12)}await p.mouse.up();if(i==1||i==4)await p.screenshot({path:`${o}/p${w}-${i}.png`})}
+await p.waitForTimeout(2000);await idle('tras vuelta');await cubre('tras vuelta');
+await p.mouse.move(w/2,y);for(let i=0;i<12;i++){await p.mouse.wheel(0,60);await p.waitForTimeout(20)}await p.waitForTimeout(1500);await idle('lejos');await cubre('lejos');await p.screenshot({path:`${o}/p${w}-lejos.png`});
+await p.click('#back');await p.waitForTimeout(150);await p.mouse.move(w*.5,y);await p.mouse.down();await p.mouse.move(w*.5+30,y,{steps:4});await p.mouse.up();await p.waitForTimeout(1800);await idle('vuelo cortado');await cubre('vuelo cortado');
+await p.setViewportSize({width:w-40,height:h-60});await p.waitForTimeout(1500);await idle('otro tamaño');await cubre('otro tamaño');await x.close()}process.exit()})().catch(e=>{console.log(e);process.exit(1)})

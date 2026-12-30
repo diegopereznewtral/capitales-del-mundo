@@ -1,0 +1,15 @@
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs');
+http.createServer((q,r)=>{const f='/home/user/capitales/app'+(q.url=='/'?'/index.html':q.url.split('?')[0]);fs.existsSync(f)?(r.setHeader('content-type',f.endsWith('json')?'application/json':'text/html;charset=utf-8'),r.end(fs.readFileSync(f))):(r.statusCode=404,r.end())}).listen(8123);
+(async()=>{const b=await chromium.launch(),o=process.argv[2];const p=await b.newPage({viewport:{width:390,height:760}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:8123/');await p.waitForSelector('#map canvas',{state:'attached'});await p.waitForTimeout(700);await p.screenshot({path:o+'/1.png'});
+const data=JSON.parse(fs.readFileSync('/home/user/capitales/app/paises.json'));const cur=async()=>{const n=await p.textContent('#name');return data.find(d=>d.p==n)};
+let c=await cur();await p.fill('#answer','Lima');await p.press('#answer','Enter');console.log(await p.textContent('#say'));
+await p.click('#eye');console.log(c.k,await p.textContent('#say'));await p.click('#eye');console.log(await p.textContent('#say'));
+await p.fill('#answer',c.k.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''));await p.press('#answer','Enter');console.log(await p.textContent('#say'));await p.waitForTimeout(300);await p.screenshot({path:o+'/2.png'});await p.waitForTimeout(1500);
+console.log('cambia solo:',c.t?'(nota)':(await cur()).c!=c.c);
+await p.goto('http://localhost:8123/#lista');await p.waitForSelector('#h-FR');await p.fill('#find','jap');await p.fill('#h-JP','JUEGOS 2020');await p.press('#h-JP','Tab');await p.selectOption('#d-JP','3');
+await p.click('nav a >> nth=0');await p.click('#filter');await p.click('[data-l="3"]');await p.click('[data-z=AS]');await p.waitForTimeout(200);await p.screenshot({path:o+'/3.png'});await p.click('#done');
+let cnt={},seenJP=0;for(let i=0;i<400;i++){c=await cur();const l=c.c=='JP'?3:c.d;cnt[c.z+l]=(cnt[c.z+l]||0)+1;if(c.c=='JP'&&!seenJP){seenJP=1;await p.click('#eye');await p.click('#eye');console.log('JP:',await p.textContent('#say'))}await p.evaluate(()=>{document.getElementById('skip').click();document.getElementById('next').click()})}console.log('mezcla difícil Asia',cnt);
+await p.click('nav a >> nth=1');await p.waitForTimeout(600);await p.screenshot({path:o+'/4.png'});await p.click('nav a >> nth=2');await p.waitForTimeout(300);await p.screenshot({path:o+'/5.png'});
+const w=await b.newPage({viewport:{width:1200,height:800},colorScheme:'dark'});await w.goto('http://localhost:8123/');await w.waitForSelector('#map canvas',{state:'attached'});await w.waitForTimeout(700);await w.screenshot({path:o+'/6.png'});
+console.log('overflow',await p.evaluate(()=>document.documentElement.scrollWidth));process.exit()})();

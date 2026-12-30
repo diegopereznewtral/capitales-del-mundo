@@ -1,0 +1,12 @@
+// Fluidez de la celebración de récord. node fiesta.cjs html puerto salida [cpu]
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http');const A='/home/user/capitales/app/',[,,H,P,O,X=4]=process.argv,D=JSON.parse(fs.readFileSync(A+'paises.json'));
+http.createServer((q,r)=>{r.setHeader('content-type',q.url.endsWith('json')?'application/json':'text/html;charset=utf-8');r.end(fs.readFileSync(q.url=='/'?H:A+q.url))}).listen(+P);
+(async()=>{const b=await chromium.launch(),p=await(await b.newContext({viewport:{width:402,height:758},isMobile:true,hasTouch:true,deviceScaleFactor:3})).newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{localStorage.capitales='{"ios":true}'});await p.goto(`http://localhost:${P}/#contrarreloj`);await p.waitForTimeout(1500);await p.click('[data-go]');await p.waitForTimeout(2600);
+for(let i=0;i<9;i++){const x=await p.innerText('#name');await p.evaluate(v=>{const a=document.getElementById('answer');a.value=v;a.dispatchEvent(new Event('input'))},D.find(d=>d.p==x).k);await p.waitForFunction(x=>document.getElementById('name').textContent!=x,x)}
+const c=await p.context().newCDPSession(p);await c.send('Emulation.setCPUThrottlingRate',{rate:+X});await p.evaluate(()=>document.getElementById('stop').click());await p.waitForSelector('#win',{state:'attached'});
+const m=await p.evaluate(()=>new Promise(f=>{const t0=performance.now(),d=[];let l=t0;(function g(){const n=performance.now();d.push(n-l);l=n;n-t0<6000?requestAnimationFrame(g):f(d.slice(1))})()}));
+m.sort((a,b)=>a-b);const s=m.reduce((a,b)=>a+b,0);console.log(O.split('/').pop(),'fps',(m.length/s*1e3).toFixed(1),'p95',m[Math.floor(m.length*.95)].toFixed(0),'ms; peor',m.at(-1).toFixed(0),'ms; >50 ms:',m.filter(x=>x>50).length);
+await c.send('Emulation.setCPUThrottlingRate',{rate:1});await p.waitForTimeout(1500);await p.evaluate(()=>{});await p.waitForFunction(()=>!document.querySelector('#win'));
+await p.click('[data-go]');await p.waitForTimeout(2600);for(let i=0;i<10;i++){const x=await p.innerText('#name');await p.evaluate(v=>{const a=document.getElementById('answer');a.value=v;a.dispatchEvent(new Event('input'))},D.find(d=>d.p==x).k);await p.waitForFunction(x=>document.getElementById('name').textContent!=x,x)}
+await p.evaluate(()=>document.getElementById('stop').click());await p.waitForSelector('#win',{state:'attached'});await p.waitForTimeout(3000);await p.screenshot({path:O+'.png'});process.exit()})().catch(e=>{console.log('MAL',e.message);process.exit(1)})

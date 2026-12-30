@@ -1,0 +1,15 @@
+// Simula la ruleta con el código real de la app y prueba Maldivas y el tope de pistas
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http');const o=process.argv[2];
+let html=fs.readFileSync('/home/user/capitales/app/index.html','utf8').replace("const hot=window.claude?.hot;","window.T={sim(l,z,n,rec){S={...S,l,z,v:{},p:{},only:false};const h=[];for(let i=0;i<n;i++){const d=rec?remember():pick();mark(d.c);h.push(d.c+lvl(d));if(i%5==0)S.p[d.c]=[0,1,2]}return h},ver:c=>show(by[c]||D.find(d=>d.c==c)),get D(){return D},get C(){return C}};const hot=window.claude?.hot;");
+http.createServer((q,r)=>{r.setHeader('content-type',q.url.endsWith('json')?'application/json':'text/html;charset=utf-8');r.end(q.url=='/'?html:fs.readFileSync('/home/user/capitales/app'+q.url))}).listen(process.argv[3]?8272:8271);
+(async()=>{const b=await chromium.launch(),x=await b.newContext({viewport:{width:390,height:800},deviceScaleFactor:2,isMobile:true,hasTouch:true}),p=await x.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:'+(process.argv[3]?8272:8271)+'');await p.waitForTimeout(1800);const inicio=await p.evaluate(()=>[Object.keys(JSON.parse(localStorage.capitales).v),JSON.parse(localStorage.capitales).t]);
+await p.reload();await p.waitForTimeout(1500);console.log('recuerda tras recargar',inicio,await p.evaluate(()=>Object.keys(JSON.parse(localStorage.capitales).v)));
+if(!process.argv[3])for(const[n,...a]of[['todas mundo',4,[]],['fácil mundo',1,[]],['media mundo',2,[]],['difícil mundo',3,[]],['media África',2,['AF']],['fácil Oceanía',1,['OC']],['difícil Europa',3,['EU']],['recordar',2,[],1]]){const[l,z,rec]=a,h=await p.evaluate(a=>T.sim(...a),[l,z,2000,rec]);
+ const last={},gap=[],nv={};h.forEach((c,i)=>{if(c in last)gap.push(i-last[c]);last[c]=i;nv[c.at(-1)]=(nv[c.at(-1)]||0)+1});gap.sort((a,b)=>a-b);const u=new Set(h),q=f=>gap[Math.floor(gap.length*f)];let all=new Set,k=0;for(const c of h){k++;all.add(c);if(all.size==u.size)break}
+ console.log(n.padEnd(15),'países',u.size,'| vuelve a salir tras: mín',gap[0],'5%',q(.05),'mediana',q(.5),'| han salido todos en',k,'| niveles',JSON.stringify(nv))}
+const malos=await p.evaluate(()=>T.D.filter(d=>!T.C[d.c]||T.C[d.c].some(v=>!Number.isFinite(v))).map(d=>d.p));console.log('sin centro:',malos.length);
+await p.evaluate(()=>{S0=T.ver('MV')}).catch(()=>p.evaluate(()=>T.ver('MV')));await p.waitForTimeout(2200);await p.screenshot({path:o+'/mv.png'});
+const r=[];const cs=await p.evaluate(()=>T.D.map(d=>[d.c,d.k,(d.k.match(/\p{L}/gu)||[]).length]));
+for(const[c,k,n]of cs.filter(c=>c[2]<9)){const v=await p.evaluate(c=>{T.ver(c);const e=document.getElementById('eye');let i=0;while(!e.disabled&&i<30&&c!='SZ'){e.click();i++}return[i,document.querySelector('#say strong')?.textContent]},c);if(c=='SZ')continue;const l=((v[1]||'').match(/\p{L}/gu)||[]).length;if(n<7?l!=Math.min(3,n-1):l!=n)console.log('MAL',c,k,n,v);if(n<8)r.push(k+':'+v.join('/'))}
+console.log(r.slice(0,24).join(' · '));process.exit()})().catch(e=>{console.log(e);process.exit(1)})

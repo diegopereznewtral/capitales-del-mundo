@@ -1,0 +1,26 @@
+{"skill": "f578aba9.53cf0b46", "harness": "1.1", 
+ "name": "Adivina la capital",
+ "prompt": "Un widget para jugar en la pantalla de inicio: sale la bandera de un país, escribo la capital en el propio widget y cambia solo; si no, cada media hora. Con pistas: primera letra, luego mi pista o la segunda letra. Fáciles, medias o difíciles y por continentes.",
+ "look": {
+  "level": 3,
+  "style": "Wall map color",
+  "idea": "Qué país es y cuál es su capital",
+  "hero": "La bandera y el país",
+  "archetype": "headline",
+  "palette": "color de mapa escolar según el continente, tinta azul petróleo",
+  "type": "rounded, bold"
+ },
+ "hosts": [],
+ "location": false,
+ "input": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "cada media hora",
+   "every": 30
+  }
+ ]
+}

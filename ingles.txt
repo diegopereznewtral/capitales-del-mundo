@@ -1,0 +1,42 @@
+# código|país|capital|también vale en inglés|nota en inglés (vacío: se toma de world-countries)
+BI||||It replaced Bujumbura as the political capital in 2019.
+BJ||||Porto-Novo is the official capital; Cotonou is the seat of government. Both count.
+CI||||Abidjan is the largest city and hosts much of the government.
+GQ||Ciudad de la Paz||Capital since January 2026, by decree. It used to be Malabo, and many lists are still out of date.
+NG||||Lagos is the most populous city, but it stopped being the capital in 1991.
+SZ||Mbabane|Lobamba|Mbabane is the administrative capital; Lobamba is the royal and legislative seat. Both count.
+TZ||||Dar es Salaam is the largest city, but not the capital.
+ZA||Pretoria|Cape Town;Bloemfontein|It has three: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial). Any of them counts.
+BO||||Sucre is the constitutional capital; La Paz is the seat of government. Both count.
+HN||||The Constitution names Tegucigalpa and Comayagüela, jointly, as the capital.
+ID||||Nusantara is the planned capital, but the move still depends on a presidential decree.
+IL||||Israel declares it its capital, but most countries do not recognise it as such and keep their embassies in Tel Aviv.
+KZ||||It was called Nur-Sultan between 2019 and 2022.
+LK||Kotte|Sri Jayawardenepura Kotte;Colombo|Its full name is Sri Jayawardenepura Kotte. Colombo is the largest city and the commercial capital. Both count.
+MY||||Putrajaya is the administrative seat of government.
+PS||East Jerusalem|Jerusalem;Ramallah|Palestine proclaims East Jerusalem as its capital; the administrative seat is in Ramallah. Both count.
+YE||||The Houthis control Sana'a; the internationally recognised government operates from Aden.
+NL||||Amsterdam is the constitutional capital, although the government sits in The Hague.
+NR||||It has no official capital: the government is in the Yaren district.
+PW||||It has been the capital since 2006, in the state of Melekeok. Before that it was Koror.
+TV||||Funafuti is the capital atoll; Fongafale is its main islet. Both count.
+TR|Turkey|||
+CD|DR Congo|||
+MN||Ulaanbaatar|Ulan Bator|
+KI||Tarawa|South Tarawa|
+SM||San Marino|City of San Marino;San Marino City|
+US||Washington, D.C.|Washington;Washington DC|
+GD|||Saint George's;St George|
+AG||St. John's|Saint John's;St John|
+UA|||Kiev|
+CN|||Peking|
+LU|||Luxembourg City|
+SG|||Singapore City|
+DJ|||Djibouti City|
+GT|||Guatemala|
+MX|||Mexico|
+PA|||Panama|
+KW|||Kuwait|
+VA|||Vatican|
+BD|||Dacca|
+MM|||Nay Pyi Taw|It replaced Yangon in 2005.

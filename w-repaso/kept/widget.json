@@ -1,0 +1,27 @@
+{"harness": "1.1", 
+ "name": "Capital al vuelo",
+ "prompt": "Un widget recordatorio que cada 15 minutos rota la bandera de un país con su nombre y su capital, solo de dificultad media y difícil.",
+ "look": {
+  "level": 3,
+  "style": "Wall map color",
+  "idea": "Qué país es y cuál es su capital",
+  "hero": "La capital, junto a su bandera",
+  "verdict": "none",
+  "archetype": "headline",
+  "palette": "color de mapa escolar según el continente, tinta azul petróleo",
+  "type": "rounded, bold"
+ },
+ "hosts": [],
+ "location": false,
+ "input": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "cada 15 minutos",
+   "every": 15
+  }
+ ]
+}
