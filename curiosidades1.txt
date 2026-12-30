@@ -5,7 +5,7 @@ AO|Su animal nacional es la palanca negra gigante, un antílope.|Its national an
 BF|Su nombre significa «tierra de los hombres íntegros».|Its name means “land of upright people”.
 BF|La letra de su himno la escribió un presidente que tocaba la guitarra.|Its anthem was written by a president who played the guitar.
 BF|Lo cruzan tres ríos con nombre de color: el Volta Negro, el Rojo y el Blanco.|Three rivers with colour names cross it: the Black, Red and White Volta.
-BI|Aquí nace la fuente más remota del Nilo Blanco.|The most remote headstream of the White Nile rises here.
+BI|*Aquí nace una de las fuentes más remotas del Nilo Blanco.|One of the most remote headstreams of the White Nile rises here.
 BI|En su idioma, «bu-» indica el país y «ba-» la gente: Burundi y barundi.|In its language “bu-” marks the country and “ba-” the people: Burundi and Barundi.
 BI|Las tres estrellas de su bandera representan a sus principales grupos étnicos.|The three stars on its flag stand for its main ethnic groups.
 BJ|Se llamó Dahomey, como el antiguo reino de la zona.|It used to be called Dahomey, after the old kingdom there.
@@ -144,8 +144,8 @@ TG|Togo significa, más o menos, «orilla del agua» en ewé.|Togo means, roughl
 TG|El nombre de Lomé se explica como «pequeño mercado».|Lomé’s name is explained as “little market”.
 TG|Las cinco franjas de su bandera son sus cinco regiones.|The five stripes on its flag are its five regions.
 TN|Su país y su capital comparten nombre en español y en árabe.|In Spanish and Arabic, the country and its capital share a name.
-TN|El compositor de su himno firmó también el de Emiratos Árabes Unidos.|The composer of its anthem also wrote that of the United Arab Emirates.
 TN|El nombre de su capital se asocia a veces a la diosa fenicia Tanit.|Its capital’s name is sometimes linked to the Phoenician goddess Tanit.
+TN|*Cerca de su capital están las ruinas de Cartago, Patrimonio Mundial de la UNESCO.|The ruins of Carthage, a UNESCO World Heritage Site, lie near its capital.
 TZ|Su nombre junta los de Tanganica y Zanzíbar, unidos en 1964.|Its name joins Tanganyika and Zanzibar, which united in 1964.
 TZ|El Kilimanjaro, de 5.895 metros, es la montaña más alta de África.|Kilimanjaro, at 5,895 metres, is Africa’s highest mountain.
 TZ|Su himno comparte melodía con el de Zambia y con parte del de Sudáfrica.|Its anthem shares a tune with Zambia’s and part of South Africa’s.
@@ -185,13 +185,13 @@ BZ|El tapir es su animal nacional.|The tapir is its national animal.
 CA|Tiene al menos dos millones de lagos.|It has at least two million lakes.
 CA|Cerca del 90 % de sus habitantes vive a menos de 160 km de Estados Unidos.|About 90% of its people live within 160 km of the United States.
 CA|Su nombre viene de «kanata», aldea en lengua iroquesa.|Its name comes from “kanata”, an Iroquoian word for village.
-CL|Es el país más largo del mundo de norte a sur.|It is the world’s longest country from north to south.
+CL|*Es uno de los países más largos del mundo de norte a sur.|It is one of the longest countries in the world from north to south.
 CL|El Ojos del Salado, en la frontera argentina, es el volcán más alto del mundo.|Ojos del Salado, on the Argentine border, is the world’s highest volcano.
 CL|El desierto de Atacama está considerado el más seco del mundo, sin contar los polares.|The Atacama is considered the world’s driest desert, polar ones aside.
 CO|Es el único país de Sudamérica con costa en el Pacífico y en el Caribe.|It is the only South American country with coasts on both the Pacific and the Caribbean.
 CO|Debe su nombre a Cristóbal Colón.|It is named after Christopher Columbus.
 CO|La letra de su himno la escribió un presidente, Rafael Núñez.|Its anthem was written by a president, Rafael Núñez.
-CR|Su nombre significa eso mismo, costa rica: así la vio Colón en 1502.|Its name means “rich coast”: that is how Columbus saw it in 1502.
+CR|*El nombre «Costa Rica» aparece documentado desde 1539.|The name “Costa Rica” is documented from 1539.
 CR|*No tiene ejército desde 1948.|*It has had no army since 1948.
 CR|San José tiene cuatro volcanes cerca.|San José has four volcanoes nearby.
 CU|Es el país más grande del Caribe.|It is the largest country in the Caribbean.
@@ -239,7 +239,7 @@ NI|El lago de Nicaragua es el mayor de Centroamérica.|Lake Nicaragua is the lar
 PA|Une dos continentes y, con su canal, dos océanos.|It links two continents and, through its canal, two oceans.
 PA|El águila arpía es su ave nacional.|The harpy eagle is its national bird.
 PA|El rojo y el azul de su bandera son los de sus dos partidos históricos.|The red and blue of its flag are those of its two historic parties.
-PE|La fuente más lejana del Amazonas suele situarse aquí, en el nevado Mismi.|The Amazon’s most distant source is usually placed here, on Nevado Mismi.
+PE|*El nevado Mismi se consideró durante décadas la fuente más lejana del Amazonas.|For decades, Mount Mismi was considered the most distant source of the Amazon.
 PE|Lima es una deformación española del quechua «Rimaq».|Lima is a Spanish mispronunciation of the Quechua “Rimaq”.
 PE|En su escudo hay una vicuña, pariente de la llama.|Its coat of arms shows a vicuña, a relative of the llama.
 PY|Asunción se fundó el 15 de agosto de 1537, día de la Asunción.|Asunción was founded on 15 August 1537, the feast of the Assumption.
@@ -263,6 +263,6 @@ UY|Su punto más alto, el cerro Catedral, mide 514 metros.|Its highest point, Ce
 VC|Lo forman 32 islas y cayos.|It is made up of 32 islands and cays.
 VC|Los tres rombos de su bandera son «las gemas de las Antillas».|The three diamonds on its flag are “the gems of the Antilles”.
 VC|Su punto más alto es un volcán, La Soufrière.|Its highest point is a volcano, La Soufrière.
-VE|Su nombre significa «pequeña Venecia», por las casas sobre pilotes de Maracaibo.|Its name means “little Venice”, after the stilt houses of Maracaibo.
+VE|*El nombre del país suele explicarse como «pequeña Venecia», por las casas sobre pilotes de Maracaibo.|The country’s name is usually explained as “little Venice”, after the stilt houses of Maracaibo.
 VE|Tiene el salto del Ángel, la cascada más alta del mundo.|It has Angel Falls, the world’s highest waterfall.
 VE|Los tepuyes, sus montañas de cima plana, tienen especies que no viven en ningún otro sitio.|Its flat-topped mountains, the tepuis, host species found nowhere else.

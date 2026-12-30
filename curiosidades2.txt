@@ -145,7 +145,7 @@ AD|Su bandera combina los colores de Francia y de España.|Its flag combines the
 AL|Los albaneses llaman a su país Shqipëria, que se interpreta como «tierra de las águilas».|Albanians call their country Shqipëria, interpreted as “land of the eagles”.
 AL|El águila de su bandera tiene dos cabezas.|The eagle on its flag has two heads.
 AL|Comparte con Macedonia del Norte su cima más alta, el Korab.|It shares its highest peak, Korab, with North Macedonia.
-AT|Tiene la mayor cueva de hielo del mundo, Eisriesenwelt, de 42 kilómetros.|It has the world’s largest ice cave, Eisriesenwelt, 42 kilometres long.
+AT|*La cueva de hielo Eisriesenwelt mide 42 km, pero solo el primero tiene hielo.|The Eisriesenwelt ice cave is 42 km long, but only the first kilometre has ice.
 AT|Su nombre en alemán, Österreich, significa «reino del este».|Its German name, Österreich, means “eastern realm”.
 AT|Su antiguo himno, con música de Haydn, es hoy la melodía del de Alemania.|Its old anthem, with music by Haydn, is now the tune of Germany’s.
 BA|Su himno no tiene letra oficial.|Its anthem has no official words.
@@ -302,7 +302,7 @@ PW|Tiene más de 300 islas.|It has more than 300 islands.
 PW|El disco de su bandera no es el sol, sino la luna.|The disc on its flag is not the sun but the moon.
 PW|Ngerulmud significa «lugar del pez ángel fermentado».|Ngerulmud means “place of fermented angelfish”.
 SB|Se llama así por el rey Salomón: un explorador español creyó que había riquezas.|It is named after King Solomon: a Spanish explorer believed it held riches.
-SB|El lago Tegano es el mayor de las islas del Pacífico.|Lake Tegano is the largest lake in the Pacific islands.
+SB|*Según la UNESCO, el Tegano es el mayor lago del Pacífico insular.|According to UNESCO, Tegano is the largest lake in the insular Pacific.
 SB|Las cinco estrellas de su bandera son sus principales grupos de islas.|The five stars on its flag are its main island groups.
 TO|El capitán Cook las llamó islas de los Amigos.|Captain Cook called them the Friendly Islands.
 TO|Nukualofa quizá signifique «morada del amor».|Nukuʻalofa may mean “abode of love”.
