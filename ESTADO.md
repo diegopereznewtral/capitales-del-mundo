@@ -4,6 +4,10 @@
 - App (`app/`): 195 países con bandera y mapa; modos Jugar, Recordar, Lista y Contrarreloj.
 - Niveles y continentes, pistas, racha con recompensas, curiosidades, población, español e inglés.
 - Dos widgets de iPhone: `w-juego/` (Adivina la capital) y `w-repaso/` (Capital al vuelo).
+- Vibración al responder: un toque corto al acertar y dos al fallar, al decir la capital de otro país o al agotarse el tiempo
+  (`navigator.vibrate`, o el plugin Haptics si hay Capacitor). En Safari de iPhone no vibra: no admite `navigator.vibrate`.
+- Botón «Compartir resultado» al terminar la Contrarreloj, en español e inglés, con el enlace
+  https://capitales-del-mundo.vercel.app (menú de compartir; si no lo hay, copia al portapapeles). Prueba: `build/vibra.cjs`.
 - Publicada como artifact de claude.ai: https://claude.ai/artifact/2rQZexFFVuf6hRWTXQFbaB
 
 ## Falta

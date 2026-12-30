@@ -141,7 +141,7 @@ dialog #medal{margin:12px 0 0;min-height:24px}
 #sheet .pick.z{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}#sheet .z button{padding:0 2px;font-size:clamp(13px,3.95vw,16px);white-space:nowrap}#sheet .rec{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:0 14px;padding:12px 16px;border-radius:18px;background:var(--fill)}#sheet .rec svg{grid-row:1/3}#sheet .rec b{font-size:22px;font-weight:800;line-height:1.1}#sheet .rec span{grid-column:2;color:var(--soft);font-size:16px}#sheet .rec em{grid-area:1/3/3/4;font-style:normal;font-weight:800;font-size:15px;padding:7px 12px;border-radius:99px;background:#ffd23f;color:#12303d}
 #sheet .medals{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:14px 0 0}#sheet .medals i{width:min(100%,46px);height:auto;aspect-ratio:1;font-size:15px}#sheet #info{min-height:23px;margin:8px 0 0;font-size:15px}
 #sheet .was{display:flex;align-items:center;gap:12px;margin:12px 0 14px;line-height:1.2}#sheet .was img{width:56px;aspect-ratio:4/3;border-radius:7px;border:1px solid var(--line)}#sheet .was b{display:block;font-size:19px}#sheet .was span{color:var(--soft)}
-#sheet .act{position:sticky;bottom:0;display:flex;gap:8px;padding:12px 0 18px;background:linear-gradient(transparent,var(--bg) 12px)}#sheet .act button{flex:1;height:54px;font-weight:700}#sheet .act .main{flex:2;background:var(--red);color:var(--onred);font-size:19px}
+#sheet .act{position:sticky;bottom:0;display:flex;gap:8px;padding:12px 0 18px;background:linear-gradient(transparent,var(--bg) 12px)}#sheet .act{flex-wrap:wrap}#sheet .act [data-share]{flex-basis:100%}#sheet .act button{flex:1;height:54px;font-weight:700}#sheet .act .main{flex:2;background:var(--red);color:var(--onred);font-size:19px}
 #clock{position:absolute;z-index:3;right:12px;top:calc(12px + env(safe-area-inset-top,0px));width:66px;height:66px;display:grid;place-items:center;border-radius:50%;background:var(--bg);box-shadow:0 4px 18px #0c2a3630;font-weight:800;font-size:27px;font-variant-numeric:tabular-nums;pointer-events:none}
 #clock svg{position:absolute;inset:4px;rotate:-90deg}#clock circle{fill:none;stroke:var(--fill);stroke-width:6}#clock circle+circle{stroke:var(--ok);stroke-linecap:round}#clock.last{color:var(--red);animation:late .5s ease-in-out infinite alternate}#clock.last circle+circle{stroke:var(--red)}@keyframes late{to{scale:1.1}}
 .typing #clock{width:52px;height:52px;font-size:22px}
@@ -443,16 +443,18 @@ function score(ok){const[a,b,c]=st(q.c);S.p[q.c]=ok?[a+1,b,Math.max(0,c-1)]:[a,b
 function lose(){if(!run||!counts)return;run=S.run=0;save();sum();const c=$('chip');c.classList.remove('pop','fin');void c.offsetWidth;c.classList.add('fin')}
 // Cada vez toca una curiosidad distinta del país; no se repite hasta haberlas visto todas
 function fact(d){const l=facts(d),f=S.f??={},i=f[d.c]==null?(d.t?0:Math.floor(Math.random()*l.length)):(f[d.c]+1)%l.length;f[d.c]=i;try{localStorage.setItem('capitales',JSON.stringify(S))}catch{}return l[i]}
-function finish(ok,...msg){over=true;score(ok);hold();$('answer').className=ok?'yes':'was';$('answer').value=cap(q);$('eye').disabled=true;$('skip').hidden=true;$('next').hidden=false;
+function finish(ok,...msg){if(ok)buzz(true);over=true;score(ok);hold();$('answer').className=ok?'yes':'was';$('answer').value=cap(q);$('eye').disabled=true;$('skip').hidden=true;$('next').hidden=false;
   const n=ok&&msg[1]?note(q):fact(q),extra=(msg[1]&&ok?msg[1]:'')+n,wait=extra?Math.max(5000,Math.min(8000,2500+extra.length*55)):ok?1000:3000,m=ok&&counts&&TIERS.find(t=>t.n==run);
   say(...msg,n?' '+n:'');if(ok)party();if(m)timer=setTimeout(()=>celebrate(m,()=>over&&after(wait,next)),800);else after(wait,next)}
-$('form').onsubmit=e=>{e.preventDefault();if(!q)return;if(over)return next();const v=$('answer').value;if(!norm(v))return;if(game){const r=judge(v);return r=='ok'||r=='casi'?hitRace():r?wrong():0}
+$('form').onsubmit=e=>{e.preventDefault();if(!q)return;if(over)return next();const v=$('answer').value;if(!norm(v))return;if(game){const r=judge(v);return r=='ok'||r=='casi'?hitRace():r?wrong():buzz(false)}
   const r=judge(v);
   if(r=='ok'||r=='casi'){const clean=!miss&&!hint;const alt=r=='ok'&&!q.t&&!q.e.concat(q.k,q.m).some(k=>norm(k)==norm(v));
     return finish(true,[clean?tx('¡Bien, a la primera!','Right first time!'):tx('¡Bien!','Correct!'),'ok'],r=='casi'?tx(' Se escribe ',' It’s spelled ')+cap(q)+'.':alt?tx(' También vale; aquí la escribimos ',' That works too; here we write ')+cap(q)+'.':'')}
-  if(r)wrong()};
+  if(r)wrong();else buzz(false)};
+// Vibra al responder: un toque corto al acertar, dos al fallar. Donde no se puede vibrar, no hace nada
+function buzz(ok){try{const h=window.Capacitor?.Plugins?.Haptics;if(h){const tap=()=>h.impact({style:ok?'LIGHT':'MEDIUM'})?.catch?.(()=>{});tap();if(!ok)setTimeout(tap,150)}else navigator.vibrate?.(ok?30:[60,80,60])}catch{}}
 // Solo se marca si es la capital de otro país: letras en rojo y una sacudida corta. Cualquier otra cosa se ignora
-function wrong(){miss++;if(!game){lose();hold()}const a=$('answer');a.className='';void a.offsetWidth;a.className='no'}
+function wrong(){buzz(false);miss++;if(!game){lose();hold()}const a=$('answer');a.className='';void a.offsetWidth;a.className='no'}
 // Se da por buena sola en cuanto coincide; mientras no coincida, no pasa nada
 $('answer').oninput=()=>{const a=$('answer');if(!q)return;if(over){a.value=cap(q);return}const was=a.classList.contains('no')?a.dataset.no:'';a.className='';const r=judge(a.value),t=norm(a.value);if(r=='ok')$('form').requestSubmit();else if(r&&r!='casi'&&!valid(q).some(k=>norm(k).startsWith(t))){if(was==r.c)a.className='no still';else wrong();a.dataset.no=r.c}};
 // Al escribir en el móvil, la escena se recoloca ANTES de que salga el teclado, para que no tape ni desplace nada
@@ -614,7 +616,7 @@ function menu(){endGoal();unpeek();free=held=false;$('back').hidden=true;$('pole
 <div class="rec">${flame(46)}<b>${tx('Récord: ','High score: ')+b}</b><span>${z.length?tx('Solo cuenta con el mundo entero','Only counts with the whole world'):tx('Cuenta igual con 5 que con 30 segundos','Counts the same with 5 or 30 seconds')}</span></div>${medals()}
 <div class="act"><button type="button" class="main" data-go>${tx('Empezar','Start')}</button></div>`;tint(e.querySelector('.rec'),b)}
 $('sheet').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,e2=$('sheet'),y=e2.scrollTop;
-  if('go'in d)return startRace();if('menu'in d)return menu();
+  if('share'in d)return share(b);if('go'in d)return startRace();if('menu'in d)return menu();
   if(d.i){const t=RACE[d.i];if(b.classList.contains('off')){$('info').textContent=tx(`«${t.name()}»: acierta ${t.n} seguidas con el mundo entero.`,`“${t.name()}”: get ${t.n} in a row with the whole world.`)}else celebrate(t);return}
   let sel;if(d.s){S.cs=+d.s;sel=`[data-s="${d.s}"]`}else if(d.z){const z=zone();S.cz=z.includes(d.z)?z.filter(k=>k!=d.z):[...z,d.z];if(S.cz.length==5)S.cz=[];sel=`[data-z="${d.z}"]`}else{S.cz=[];sel='[data-w]'}
   save();e2.style.animation='none';menu();e2.scrollTop=y;e2.querySelector(sel)?.focus({preventScroll:true})};
@@ -624,8 +626,8 @@ function startRace(){const z=zone(),deck=D.filter(d=>!z.length||z.includes(d.z))
   const t=$('three');t.hidden=false;let k=3;(function go(){if(game!=me)return;if(!k){t.hidden=true;document.body.classList.remove('ready');return deal()}t.innerHTML=`<span>${k--}</span>`;timer=setTimeout(go,650)})()}
 function tally(){const c=$('chip');c.innerHTML=flame(26)+`<span>${game.n}</span>`;c.setAttribute('aria-label',tx('Llevas ','So far: ')+game.n);tint(c,game.n)}
 function deal(){const d=game.deck.pop();if(!d)return endRace(true);show(d);const end=performance.now()+game.ms,c=$('clock'),ring=c.querySelectorAll('circle')[1],num=c.querySelector('span');c.hidden=false;
-  const paint=()=>{const left=Math.max(0,end-performance.now());num.textContent=Math.ceil(left/1000);ring.style.strokeDashoffset=(1-left/game.ms).toFixed(3);c.classList.toggle('last',left<=3000)};clearInterval(tick);paint();tick=setInterval(paint,100);after(game.ms,()=>endRace(false))}
-function hitRace(){if(!game||over||!q)return;clearInterval(tick);clearTimeout(timer);count?.pause();$('clock').classList.remove('last');over=true;game.n++;game.done.push(q);const a=$('answer');a.className='yes';a.value=cap(q);caret();tally();const c=$('chip');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');party();timer=setTimeout(deal,420)}
+  const paint=()=>{const left=Math.max(0,end-performance.now());num.textContent=Math.ceil(left/1000);ring.style.strokeDashoffset=(1-left/game.ms).toFixed(3);c.classList.toggle('last',left<=3000)};clearInterval(tick);paint();tick=setInterval(paint,100);after(game.ms,()=>{buzz(false);endRace(false)})}
+function hitRace(){if(!game||over||!q)return;clearInterval(tick);clearTimeout(timer);count?.pause();$('clock').classList.remove('last');over=true;buzz(true);game.n++;game.done.push(q);const a=$('answer');a.className='yes';a.value=cap(q);caret();tally();const c=$('chip');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');party();timer=setTimeout(deal,420)}
 // Fin de la partida: se ve la respuesta un momento, luego la celebración si la hay y después el resultado
 function endRace(all){const g=game;if(!g)return;clearInterval(tick);halt();const miss=all||over?null:q;over=true;
   if(miss){$('answer').className='was';$('answer').value=cap(miss);caret();$('clock').classList.remove('last')}
@@ -634,10 +636,13 @@ function endRace(all){const g=game;if(!g)return;clearInterval(tick);halt();const
     if(top)celebrate({n:g.n,top:true,c:FIRE[10],flags:g.done,fx:['salva','fuegos','orbita','confeti','estallido'],name:()=>tx('¡Nuevo récord!','New high score!'),msg:()=>tier?tx('Premio conseguido: ','Reward earned: ')+tier.name()+'.':tx('Nadie te había visto ir tan rápido.','Nobody has seen you go this fast.')});
     else if(tier)celebrate(tier);
     else if(all)celebrate({n:g.n,c:FIRE[8],flags:g.done,fx:['banderas','confeti'],name:()=>tx('¡Completado!','All done!'),msg:()=>tx('No se te ha escapado ni una capital.','Not a single capital got away.')})},miss?1500:500)}
-function result(g,miss,all,top){const e=$('sheet');e.style.animation='';e.innerHTML=`<h1>${all?tx('¡Completado!','All done!'):miss?tx('¡Tiempo!','Time’s up!'):tx('Partida terminada','Game over')}</h1>
+let brag='';
+async function share(b){try{if(navigator.share)return await navigator.share({text:brag})}catch(x){if(x.name=='AbortError')return}
+  try{await navigator.clipboard.writeText(brag);b.textContent=tx('¡Texto copiado!','Copied to clipboard!')}catch{const p=document.createElement('p');p.textContent=brag;p.style.cssText='flex-basis:100%;margin:0;user-select:all';b.replaceWith(p)}}
+function result(g,miss,all,top){const e=$('sheet');brag=tx(`Capitales del mundo, contrarreloj (${g.ms/1000} s por bandera): `,`World capitals time trial (${g.ms/1000} s per flag): `)+(g.world?tx(`racha de ${g.n} con el mundo entero`,`a streak of ${g.n} with the whole world`):tx(`${g.n} aciertos de ${g.total}`,`${g.n} of ${g.total} correct`))+tx('. ¿Me superas? ','. Can you beat me? ')+'https://capitales-del-mundo.vercel.app';e.style.animation='';e.innerHTML=`<h1>${all?tx('¡Completado!','All done!'):miss?tx('¡Tiempo!','Time’s up!'):tx('Partida terminada','Game over')}</h1>
 ${miss?`<div class="was"><img alt="" src="${F[miss.c]}"><div><span>${tx('La capital de ','The capital of ')+esc(nom(miss))+tx(' es',' is')}</span><b>${esc(cap(miss))}</b></div></div>`:`<p>${tx(`${g.ms/1000} segundos por bandera`,`${g.ms/1000} seconds per flag`)}</p>`}
 <div class="rec">${flame(46)}<b>${g.world?tx('Racha: ','Streak: ')+g.n:tx(`Aciertos: ${g.n} de ${g.total}`,`Correct: ${g.n} of ${g.total}`)}</b><span>${g.world?tx('Récord: ','High score: ')+(S.cb||0):tx('El récord solo cuenta con el mundo entero','The high score only counts with the whole world')}</span>${top?`<em>${tx('¡Nuevo récord!','New record!')}</em>`:''}</div>${g.world?medals():'<p></p>'}
-<div class="act"><button type="button" data-menu>${tx('Cambiar','Change')}</button><button type="button" class="main" data-go>${tx('Otra vez','Play again')}</button></div>`;tint(e.querySelector('.rec'),g.n);e.scrollTop=0}
+<div class="act"><button type="button" data-share aria-live="polite">${tx('Compartir resultado','Share result')}</button><button type="button" data-menu>${tx('Cambiar','Change')}</button><button type="button" class="main" data-go>${tx('Otra vez','Play again')}</button></div>`;tint(e.querySelector('.rec'),g.n);e.scrollTop=0}
 $('stop').onclick=()=>{if(!game)return;if(!q){offRace();return menu()}endRace(false)};
 function rows(){const t=norm($('find').value),L=(en()?[...D].sort((a,b)=>a.n.localeCompare(b.n,'en')):D).filter(d=>!t||norm(d.p+d.k).includes(t)||norm(d.n+d.m).includes(t));
   $('rows').innerHTML=L.map(d=>`<li data-c="${d.c}"><img alt="" loading="lazy" src="${F[d.c]}"><div><b>${nom(d)}</b><span>${cap(d)}</span></div><select id="d-${d.c}" aria-label="${tx("Dificultad de","Difficulty of")} ${nom(d)}">${[1,2,3].map(l=>`<option value="${l}" ${lvl(d)==l?'selected':''}>${tx(['','Fácil','Media','Difícil'],['','Easy','Medium','Hard'])[l]}</option>`).join('')}</select><input id="h-${d.c}" maxlength="160" placeholder="${tx("Tu pista","Your hint")}" aria-label="${tx("Tu pista para","Your hint for")} ${nom(d)}"></li>`).join('')||tx('<li>Ningún país coincide con la búsqueda.</li>','<li>No country matches your search.</li>');
